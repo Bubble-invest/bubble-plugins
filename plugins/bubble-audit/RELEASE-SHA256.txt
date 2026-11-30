@@ -1,0 +1,4 @@
+plugin: bubble-audit
+version: 0.3.0
+commit: 1e02ad58de390e5b303362663189dd60d3d81a6a
+tree-sha256: 4738d50fbbc11cb831a15e196e4f7425922300dcdab63eaa45c93edc842f6db1

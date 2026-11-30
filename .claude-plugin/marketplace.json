@@ -10,14 +10,14 @@
     {
       "name": "bubble-eclosion",
       "source": "./plugins/bubble-eclosion",
-      "description": "Le Diagnostic Bubble : cartographier vos processus, cerner vos besoins, noter votre situation sur cinq axes, mesurer les risques avant et après l'IA, et fixer vos priorités.",
-      "version": "0.1.0"
+      "description": "Le canal d'échange avec Bubble, le parcours guidé de l'Éclosion, le Diagnostic Bubble : cartographier vos processus, cerner vos besoins, noter votre situation sur cinq axes, mesurer les risques avant et après l'IA, et fixer vos priorités. Et le relevé hebdomadaire de vos routines.",
+      "version": "0.3.0"
     },
     {
       "name": "bubble-audit",
       "source": "./plugins/bubble-audit",
       "description": "L'audit Bubble : relire vos skills, routines et processus qui utilisent l'IA, les noter sur cinq axes avec preuves, repérer les validations humaines, mesurer les risques après l'IA, comparer aux pratiques d'un guide de votre secteur, et proposer des corrections en texte.",
-      "version": "0.2.0"
+      "version": "0.3.0"
     }
   ]
 }

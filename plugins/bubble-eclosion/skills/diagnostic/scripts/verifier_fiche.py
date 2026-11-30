@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Vérifie une fiche client Bubble contre le modèle (bibliothèque standard seulement).
 
-Usage : verifier_fiche.py fiche.md|- [--sources] [--cabinet NOM]
+Usage : verifier_fiche.py fiche.md [--sources] [--cabinet NOM]
   --sources  mode interne Bubble : chaque ligne renseignée doit finir par [source : ...]
-  -          lit la fiche sur l'entrée standard
   --cabinet  refuse la fiche si elle porte le nom d'un autre cabinet
 Sortie : « Fiche utilisable. » (code 0) ou la liste des problèmes (code 1). Fichier illisible : code 2.
 """
@@ -114,7 +113,7 @@ def main(argv):
         print(__doc__, file=sys.stderr)
         return 2
     try:
-        texte = sys.stdin.read() if chemin == "-" else open(chemin, encoding="utf-8").read()
+        texte = open(chemin, encoding="utf-8").read()
     except OSError as e:
         print(f"Erreur : fichier illisible ({e})", file=sys.stderr)
         return 2
