@@ -15,7 +15,7 @@ https://github.com/Bubble-invest/bubble-plugins
 
 Activez ensuite les plugins souhaités. Les mises à jour arrivent par la même adresse.
 
-Ces plugins ne contiennent aucune donnée client ni aucun réglage client : vos réglages restent chez vous. Chaque version porte un fichier `RELEASE.sha256` qui permet de vérifier son contenu.
+Ces plugins ne contiennent aucune donnée client ni aucun réglage client : vos réglages restent chez vous. Chaque version porte un fichier `RELEASE-SHA256.txt` qui permet de vérifier son contenu.
 
 ---
 

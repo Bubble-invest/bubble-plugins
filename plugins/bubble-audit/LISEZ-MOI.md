@@ -25,7 +25,7 @@ Elle s'appuie aussi sur la grille de bonnes pratiques de Bubble sur la forme des
 
 **Si votre organisation ne voit pas le dépôt, Bubble vous fournit l'extension en fichier zip daté** (son nom porte la date et une empreinte). L'Owner le téléverse une fois dans la liste des extensions de l'organisation, puis le met à disposition de l'équipe.
 
-Dans les deux cas, c'est le même contenu : l'empreinte inscrite dans le fichier RELEASE.sha256 est identique.
+Dans les deux cas, c'est le même contenu : l'empreinte inscrite dans le fichier RELEASE-SHA256.txt est identique.
 
 ## Comment le retirer
 

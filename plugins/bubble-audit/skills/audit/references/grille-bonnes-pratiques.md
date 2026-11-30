@@ -68,7 +68,7 @@ Le dépôt public https://github.com/anthropics/skills n'a pas été utilisé : 
 | E3 | Les scripts gèrent eux-mêmes les erreurs prévisibles (fichier absent, accès refusé) avec un message utile. | Ne pas laisser Claude deviner quoi faire après un plantage. | [BP] |
 | E4 | Aucune valeur « magique » : chaque seuil ou paramètre (ex. un taux, un délai, un plafond) a un commentaire qui le justifie. | Si l'auteur ne sait pas pourquoi 47, Claude non plus. | [BP] |
 | E5 | Les chemins utilisent `/` et non `\`. | Les chemins Windows cassent sur les autres systèmes. | [BP] |
-| E6 | Les bibliothèques nécessaires sont listées, et leur disponibilité vérifiée sur la plateforme visée. | Sur l'API, pas d'installation possible ; sur claude.ai, l'accès réseau dépend des réglages admin. | [BP], [OV] |
+| E6 | Les bibliothèques nécessaires sont listées, et leur disponibilité vérifiée sur la plateforme visée. | Sur l'API, on ne peut pas ajouter de paquets ; sur claude.ai, l'accès à internet dépend des réglages admin. | [BP], [OV] |
 | E7 | Les outils MCP (connecteurs) sont nommés en entier : `Serveur:outil` (ex. `Drive:search`). | Sans le préfixe, Claude peut ne pas trouver l'outil quand plusieurs connecteurs sont branchés. | [BP] |
 
 ## F. Déroulé et boucles de vérification
@@ -100,7 +100,7 @@ Le dépôt public https://github.com/anthropics/skills n'a pas été utilisé : 
 
 | # | À vérifier | Pourquoi | Source |
 |---|---|---|---|
-| I1 | Tous les fichiers du skill (texte, scripts, images) ont été relus : aucun appel réseau, accès fichier ou action sans rapport avec le but annoncé. | Un skill peut faire exécuter du code ou des outils ; il se traite comme un logiciel installé. | [OV], [SC] |
+| I1 | Tous les fichiers du skill (texte, scripts, images) ont été relus : aucun accès à internet, accès fichier ou action sans rapport avec le but annoncé. | Un skill peut déclencher des outils et du code ; il se relit avec la même prudence qu'un logiciel ajouté sur le poste. | [OV], [SC] |
 | I2 | Si le skill va chercher des données sur des URL externes, le risque est identifié (ce contenu pourrait contenir des instructions malveillantes). | Une source externe peut changer ou être compromise. | [OV] |
 | I3 | Le skill qui touche des données sensibles (clients, données personnelles ou financières) ne les envoie vers aucun système extérieur non prévu. | Risque de fuite de données. | [OV] |
 | I4 | Dans Claude Code, `allowed-tools` n'autorise que le strict nécessaire. | Il pré-autorise des outils sans demander à l'utilisateur. | [CC] |
@@ -113,7 +113,7 @@ Le dépôt public https://github.com/anthropics/skills n'a pas été utilisé : 
 - **Champ `name`** : obligatoire selon [BP]/[OV] ; facultatif dans Claude Code (le nom du dossier sert alors) [CC]. Le garder pour Cowork.
 - **Champs d'en-tête** : Claude Code accepte des champs en plus (`when_to_use`, `context`, `model`, `paths`...) qui font échouer l'envoi sur claude.ai/Cowork [CC]. À vérifier selon l'endroit où les skills tournent.
 - **Table des matières** : 100 lignes selon [BP], 300 selon [SC]. La grille retient 100 (règle officielle publiée).
-- **Environnement** : réseau et installation de paquets varient selon la surface (API sans réseau ; claude.ai selon réglages admin ; Claude Code plein accès) [OV]. Les skills ne se synchronisent pas d'une surface à l'autre.
+- **Environnement** : l'accès à internet et l'ajout de paquets varient selon la surface (API sans internet ; claude.ai selon réglages admin ; Claude Code accès complet) [OV]. Les skills ne se synchronisent pas d'une surface à l'autre.
 - **Tests** : [BP] dit qu'il n'existe pas d'outil intégré ; [CC] décrit désormais le plugin skill-creator et `claude plugin eval`, réservés à Claude Code. Ces outils évoluent vite (numéros de version cités dans [CC]).
 - **Noms de modèles** (Haiku, Sonnet, Opus) cités par [BP] : la liste change avec les versions ; tester avec ceux réellement utilisés.
 - Tout ceci reflète les pages lues le 25/11/2026 ; à revérifier avant une nouvelle revue.
