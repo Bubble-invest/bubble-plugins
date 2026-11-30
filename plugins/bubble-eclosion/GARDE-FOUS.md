@@ -10,7 +10,7 @@ Ce texte est écrit pour être relu par votre propre Claude. S'il trouve une dif
 
 ## Ce que l'extension ne fait jamais
 
-- L'extension ne se connecte à aucun service : aucun de nos programmes n'ouvre de connexion, et nous n'avons aucun serveur, donc rien ne part de votre poste vers nous.
+- L'extension ne se connecte à aucun service : nos programmes n'ouvrent aucune connexion et nous n'avons aucun serveur. Nous lisons seulement ce que vous mettez dans le dossier que vous partagez avec nous, et vos conversations avec Claude suivent les conditions de votre abonnement Claude.
 - Aucune de nos skills n'envoie de message ni de courriel. Une pièce déposée par Bubble Invest dans `02 - Skills préparés` ou `05 - Outils` peut utiliser vos propres connecteurs pour lire et pour préparer des brouillons, jamais pour envoyer, et elle le dit.
 - Elle n'envoie rien à personne, ne partage rien, ne déplace rien et ne supprime rien. Si vous le demandez, elle prépare un brouillon, vous dit où se trouve le fichier, et s'arrête.
 - Elle ne modifie aucun de vos fichiers ni aucune de vos skills existantes. Elle écrit uniquement son propre document et la ligne de trace décrite plus bas : aucun fichier de travail ni fichier temporaire n'est laissé dans votre dossier (le calcul passe par l'entrée standard).
