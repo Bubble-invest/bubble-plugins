@@ -125,7 +125,7 @@ CIV_PLEINES = {"monsieur", "messieurs", "madame", "mesdames", "mademoiselle", "m
 CIVILITE = re.compile(r"(?<![\w&-])(" + "|".join(sorted(CIV_ABREGEES | CIV_PLEINES, key=len, reverse=True))
                       + r")(\.?)(?![\w&-])", re.I)
 MOTS_FONCTION = {"le", "la", "les", "et", "ou"}  # seuls mots en minuscules permis juste après une civilité pleine
-# Les deux limites, mot pour mot (rapport, GARDE-FOUS.md et carte #4016 « Plan adjusted: N4 », comparés par un test).
+# Les deux limites, mot pour mot (rapport, GARDE-FOUS.md et plan de la règle, comparés par un test).
 LIMITES_NOMS = ("un nom seul, jamais relevé dans vos fichiers",
                 "un nom écrit en minuscules après une fonction (« la gérante dupont »)")
 
@@ -137,7 +137,7 @@ def _espaces(texte):
 
 
 def _civilite_nom(texte):
-    """Vrai si une civilité est suivie d'un nom (carte #4016, « Plan adjusted: N4 ») :
+    """Vrai si une civilité est suivie d'un nom (règle sur les noms) :
     - un mot à majuscule, quel qu'il soit, entre la civilité et le prochain signe de ponctuation (. , ; : ! ? ) ou la
       fin de ligne, quels que soient les mots entre les deux (« Madame la directrice générale Lefort ») ;
     - un mot en minuscules juste après une civilité en toutes lettres (« monsieur garnier »), sauf le, la, les, et, ou, l'.
