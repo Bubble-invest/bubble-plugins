@@ -1,8 +1,10 @@
 {
   "name": "bubble-audit",
   "version": "0.2.0",
+  "icon": "icon.png",
   "description": "L'audit Bubble : relire vos skills, routines et processus qui utilisent l'IA, les noter sur cinq axes avec preuves, repérer les validations humaines, mesurer les risques après l'IA, comparer aux pratiques d'un guide de votre secteur, et proposer des corrections en texte.",
   "author": {
     "name": "Bubble Invest"
-  }
+  },
+  "license": "LicenseRef-Bubble-Invest-Proprietary"
 }
