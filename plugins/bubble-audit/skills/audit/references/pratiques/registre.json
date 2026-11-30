@@ -1,0 +1,32 @@
+{
+ "lisez_moi": [
+  "type : ebook, page_web ou document. Une source hors ebook (pratique publiée par Anthropic ou par un praticien) nomme aussi url, auteur et date."
+ ],
+ "sources": [
+  {
+   "id": "aif",
+   "type": "ebook",
+   "titre": "The AI investment firm: How leading firms are rebuilding around AI",
+   "libelle_client": "guide Anthropic",
+   "editeur": "Anthropic",
+   "edition": "2026-10",
+   "secteurs": [
+    "tous",
+    "gestion_patrimoine",
+    "long_short",
+    "quantitatif",
+    "market_making",
+    "actifs_numeriques",
+    "contrats_evenementiels",
+    "private_equity",
+    "dette_privee",
+    "venture"
+   ],
+   "langue": "en",
+   "fichier": "ai-investment-firm.points.json",
+   "points_sha256": "6972611915f61d52b392cc57146562fa7ec9b10b29ef09174d016a53fa4bed10",
+   "page_maturite": 5,
+   "statut": "actif"
+  }
+ ]
+}

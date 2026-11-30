@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "description": "Une ligne de trace ne contient que des listes fermées et des nombres : aucun texte libre, aucun nom de fichier, aucune personne, aucun montant.",
+  "champs": {
+    "plugin": {"type": "liste", "valeurs": ["bubble-eclosion", "bubble-audit"]},
+    "version": {"type": "version"},
+    "skill": {"type": "liste", "valeurs": ["diagnostic", "audit"]},
+    "date": {"type": "jour"},
+    "parties_terminees": {"type": "entier", "min": 0, "max": 5},
+    "duree": {"type": "liste", "valeurs": ["moins_de_15_min", "15_a_30_min", "30_a_60_min", "plus_de_60_min"]},
+    "processus_cartographies": {"type": "entier", "min": 0, "max": 99},
+    "scores_donnes": {"type": "entier", "min": 0, "max": 20},
+    "scores_non_evalues": {"type": "entier", "min": 0, "max": 20},
+    "resultat": {"type": "liste", "valeurs": ["termine", "interrompu", "scripts_indisponibles"]}
+  }
+}

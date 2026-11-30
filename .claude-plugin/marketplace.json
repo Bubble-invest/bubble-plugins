@@ -1,0 +1,23 @@
+{
+  "name": "bubble-plugins",
+  "owner": {
+    "name": "Bubble"
+  },
+  "metadata": {
+    "description": "Plugins Bubble pour Claude (Cowork) : Diagnostic et Audit. Aucune donnée client, aucun réglage client."
+  },
+  "plugins": [
+    {
+      "name": "bubble-eclosion",
+      "source": "./plugins/bubble-eclosion",
+      "description": "Le Diagnostic Bubble : cartographier vos processus, cerner vos besoins, noter votre situation sur cinq axes, mesurer les risques avant et après l'IA, et fixer vos priorités.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "bubble-audit",
+      "source": "./plugins/bubble-audit",
+      "description": "L'audit Bubble : relire vos skills, routines et processus qui utilisent l'IA, les noter sur cinq axes avec preuves, repérer les validations humaines, mesurer les risques après l'IA, comparer aux pratiques d'un guide de votre secteur, et proposer des corrections en texte.",
+      "version": "0.2.0"
+    }
+  ]
+}
