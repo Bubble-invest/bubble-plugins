@@ -1,0 +1,205 @@
+{
+  "schema_version": 2,
+  "description": "Une ligne de trace ne contient que des listes fermées et des nombres bornés : aucun texte libre, aucun nom de fichier, aucune personne, aucun nom de routine, aucun montant. Version 2 : les lignes de la version 1 (sans champ « type ») restent valables ; deux types de lignes s'ajoutent pour releve-hebdo, reconnus par le champ « type ».",
+  "champs": {
+    "plugin": {
+      "type": "liste",
+      "valeurs": [
+        "bubble-eclosion",
+        "bubble-audit"
+      ]
+    },
+    "version": {
+      "type": "version"
+    },
+    "skill": {
+      "type": "liste",
+      "valeurs": [
+        "diagnostic",
+        "audit"
+      ]
+    },
+    "date": {
+      "type": "jour"
+    },
+    "parties_terminees": {
+      "type": "entier",
+      "min": 0,
+      "max": 5
+    },
+    "duree": {
+      "type": "liste",
+      "valeurs": [
+        "moins_de_15_min",
+        "15_a_30_min",
+        "30_a_60_min",
+        "plus_de_60_min"
+      ]
+    },
+    "processus_cartographies": {
+      "type": "entier",
+      "min": 0,
+      "max": 99
+    },
+    "scores_donnes": {
+      "type": "entier",
+      "min": 0,
+      "max": 20
+    },
+    "scores_non_evalues": {
+      "type": "entier",
+      "min": 0,
+      "max": 20
+    },
+    "resultat": {
+      "type": "liste",
+      "valeurs": [
+        "termine",
+        "interrompu",
+        "scripts_indisponibles"
+      ]
+    }
+  },
+  "lignes_v2": {
+    "releve_hebdo_resume": {
+      "type": {
+        "type": "liste",
+        "valeurs": [
+          "releve_hebdo_resume"
+        ]
+      },
+      "version": {
+        "type": "version"
+      },
+      "semaine": {
+        "type": "semaine"
+      },
+      "routines_enregistrees": {
+        "type": "entier",
+        "min": 0,
+        "max": 99
+      },
+      "prevues": {
+        "type": "entier",
+        "min": 0,
+        "max": 999
+      },
+      "reussies": {
+        "type": "entier",
+        "min": 0,
+        "max": 999
+      },
+      "echouees": {
+        "type": "entier",
+        "min": 0,
+        "max": 999
+      },
+      "manquees": {
+        "type": "entier",
+        "min": 0,
+        "max": 999
+      },
+      "notes_ouvertes": {
+        "type": "entier",
+        "min": 0,
+        "max": 999
+      },
+      "resultat": {
+        "type": "liste",
+        "valeurs": [
+          "tout_reussi",
+          "echecs",
+          "routines_manquees",
+          "rien_de_prevu",
+          "registre_illisible"
+        ]
+      },
+      "limites_usage": {
+        "type": "entier",
+        "min": 0,
+        "max": 99
+      }
+    },
+    "releve_hebdo_routine": {
+      "type": {
+        "type": "liste",
+        "valeurs": [
+          "releve_hebdo_routine"
+        ]
+      },
+      "version": {
+        "type": "version"
+      },
+      "semaine": {
+        "type": "semaine"
+      },
+      "rang": {
+        "type": "entier",
+        "min": 1,
+        "max": 99
+      },
+      "prevues": {
+        "type": "entier",
+        "min": 0,
+        "max": 999
+      },
+      "reussies": {
+        "type": "entier",
+        "min": 0,
+        "max": 999
+      },
+      "echouees": {
+        "type": "entier",
+        "min": 0,
+        "max": 999
+      },
+      "manquees": {
+        "type": "entier",
+        "min": 0,
+        "max": 999
+      },
+      "cause": {
+        "type": "liste",
+        "valeurs": [
+          "aucune",
+          "connecteur_indisponible",
+          "limite_d_usage",
+          "fichier_introuvable",
+          "application_fermee",
+          "autorisation_expiree",
+          "delai_depasse",
+          "autre"
+        ]
+      },
+      "duree": {
+        "type": "liste",
+        "valeurs": [
+          "moins_de_5_min",
+          "5_a_15_min",
+          "plus_de_15_min",
+          "inconnue"
+        ]
+      },
+      "etape_echec": {
+        "type": "liste",
+        "valeurs": [
+          "sans_echec",
+          "lecture",
+          "traitement",
+          "ecriture",
+          "inconnue"
+        ]
+      },
+      "relances": {
+        "type": "liste",
+        "valeurs": [
+          "aucune",
+          "une",
+          "plusieurs",
+          "inconnue"
+        ]
+      }
+    }
+  },
+  "regles_v2": "reussies + echouees + manquees = prevues ; routines_enregistrees = 0 seulement si prevues = 0 ; registre_illisible : tous les compteurs à 0 (jamais écrit « tout réussi »). Version 0.2.0 du relevé : « cause » vaut « aucune » seulement sans échec ni manque ; « etape_echec » vaut « sans_echec » seulement sans échec ; « limites_usage » (résumé) ne dépasse pas les échecs et les manques. Les durées, étapes et relances sont des listes fermées : « inconnue » quand le compte rendu ne le dit pas, jamais une valeur devinée."
+}
