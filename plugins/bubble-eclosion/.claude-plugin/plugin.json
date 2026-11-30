@@ -1,10 +1,6 @@
 {
   "name": "bubble-eclosion",
-  "version": "0.1.0",
-  "icon": "icon.png",
-  "description": "Le Diagnostic Bubble : cartographier vos processus, cerner vos besoins, noter votre situation sur cinq axes, mesurer les risques avant et après l'IA, et fixer vos priorités.",
-  "author": {
-    "name": "Bubble Invest"
-  },
-  "license": "LicenseRef-Bubble-Invest-Proprietary"
+  "version": "0.3.0",
+  "description": "Le canal d'échange avec Bubble, le parcours guidé de l'Éclosion, le Diagnostic Bubble : cartographier vos processus, cerner vos besoins, noter votre situation sur cinq axes, mesurer les risques avant et après l'IA, et fixer vos priorités. Et le relevé hebdomadaire de vos routines.",
+  "author": {"name": "Bubble Invest"}
 }
