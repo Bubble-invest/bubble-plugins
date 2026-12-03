@@ -4,8 +4,8 @@ Ce texte est écrit pour être relu par votre propre Claude. S'il trouve une dif
 
 ## Ce que contient l'extension
 
-- Quatre outils : le canal (`skills/canal/SKILL.md`), le parcours (`skills/parcours/SKILL.md`), le Diagnostic (`skills/diagnostic/SKILL.md`) et le relevé hebdomadaire des routines (`skills/releve-hebdo/SKILL.md`), et des documents de référence.
-- Quatre petits programmes en Python, lisibles : `noter.py` (additions, note, case de la matrice), `verifier_fiche.py` (contrôle d'une fiche client), `verifier_trace.py` (contrôle de la ligne de trace) et `verifier_canal.py` (lit le dossier d'échange et le Fil, n'écrit rien).
+- Neuf outils : les souhaits (`skills/souhaits/SKILL.md`), le canal (`skills/canal/SKILL.md`), le parcours (`skills/parcours/SKILL.md`), le Diagnostic (`skills/diagnostic/SKILL.md`), le relevé hebdomadaire des routines (`skills/releve-hebdo/SKILL.md`), la relecture indépendante (`skills/revue-independante/SKILL.md`), la recette (`skills/recette/SKILL.md`), le suivi des routines (`skills/suivi-routines/SKILL.md`) et la salle des machines (`skills/salle-des-machines/SKILL.md`), et des documents de référence.
+- Sept petits programmes en Python, lisibles : `verifier_recette.py` (lit le dossier, n'écrit rien), `suivi.py` (lit le registre et les comptes rendus, n'écrit rien), `rendre_salle.py` (lit le dossier, écrit une page HTML sur la sortie standard, rien d'autre), `noter.py` (additions, note, case de la matrice), `verifier_fiche.py` (contrôle d'une fiche client), `verifier_trace.py` (contrôle de la ligne de trace) et `verifier_canal.py` (lit le dossier d'échange et le Fil, n'écrit rien). Aucun ne se connecte à un service.
 - Aucun crochet automatique, aucun serveur, aucun connecteur, aucun programme de lancement dans un dossier `bin`.
 
 ## Ce que l'extension ne fait jamais
@@ -65,3 +65,11 @@ Cette extension n'a aucune installation autre que son propre dossier (aucune ins
 ## Faites auditer cette extension
 
 Vous n'avez pas à nous croire sur parole : demandez à votre propre Claude de relire les fichiers de cette extension et de vous dire s'ils font bien ce que ce texte décrit, et seulement cela. S'il trouve une différence, c'est une erreur de notre part : dites-le-nous.
+
+## Relecture, recette, suivi et salle des machines
+
+- `revue-independante` ne lance aucun programme : elle lit les fichiers d'une pièce et écrit un avis, après un oui, à côté de la pièce. Elle ne modifie pas la pièce.
+- `recette` lit la fiche client, la page de suivi et les pièces importées ; elle écrit un seul fichier, `Recette - AAAA-MM-JJ.md`, après un oui.
+- `suivi-routines` est en lecture seule : elle n'écrit aucun fichier, ne modifie aucune routine et ne crée aucune tâche planifiée.
+- `salle-des-machines` lit la page `00 - Salle des machines.md` et le registre ; elle écrit un seul fichier, `00 - Salle des machines.html`, que vous pouvez supprimer à tout moment, après un oui. La page rendue n'est jamais une seconde source de vérité.
+- `souhaits` ne lance aucun programme. Elle écrit un seul fichier, `00 - Liste de souhaits.md`, à la racine du dossier d'échange que vous avez désigné, après votre oui, et jamais avant. La page de questions qu'elle vous fait construire vit dans votre propre compte : elle n'envoie rien, n'écrit pas dans le dossier et ne se connecte à aucune base partagée ; elle charge seulement une bibliothèque de dessin, dans une version fixe, pour afficher le schéma.

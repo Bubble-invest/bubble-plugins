@@ -13,6 +13,8 @@ Rangement : le mandat est proposé dans `07 - Diagnostics et audits`, après un 
 
 Page de suivi : ajoutez à la section « Mandat » de `00 - Salle des machines.md` une ligne pour le mandat (source : le fichier proposé dans `07 - Diagnostics et audits`), puis lancez `verifier_canal.py salle`.
 
-Terminé quand : les zones verte, orange et rouge sont écrites, la grille de délégation a une ligne par action de chaque routine et de chaque skill en service, et le client a relu le tout. La page de suivi `00 - Salle des machines.md` montre le mandat (`verifier_canal.py salle` répond « OK »). Montrez la grille.
+Tâche de démonstration : pour finir le parcours, proposez une seule tâche réelle et courte, sur les propres fichiers du client (2 à 3 tâches tirées de ce qu'il a retenu, plus « pas maintenant »). Faites-la avec lui, sur son oui, en brouillon : rien n'est envoyé. Ajoutez à la section « Missions » de `00 - Salle des machines.md` une ligne « Tâche de démonstration : <ce qui a été fait>, résultat noté le AAAA-MM-JJ » (statut « en essai », source : le fichier du canal qui contient le résultat), puis lancez `verifier_canal.py salle`. « Pas maintenant » : aucune ligne n'est ajoutée, la tâche reste proposée et vous le dites dans les trois lignes de fin.
+
+Terminé quand : les zones verte, orange et rouge sont écrites, la grille de délégation a une ligne par action de chaque routine et de chaque skill en service, et le client a relu le tout. La tâche de démonstration est faite et son résultat figure dans la page de suivi, ou le client a dit « pas maintenant ». La page de suivi `00 - Salle des machines.md` montre le mandat (`verifier_canal.py salle` répond « OK »). Montrez la grille.
 
 Ligne du Fil : `Parcours : étape 6 terminée - mandat et garde-fous`.

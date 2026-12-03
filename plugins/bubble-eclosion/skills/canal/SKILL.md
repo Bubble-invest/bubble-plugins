@@ -5,7 +5,7 @@ description: "Canal Bubble : crée le dossier d'échange avec Bubble, la premiè
 
 # Le canal Bubble
 
-Version 0.3.0. Le canal est le dossier d'échange entre vous et Bubble Invest : un dossier sur votre propre disque ou votre propre drive, avec une disposition fixe. C'est l'étape 1 du parcours d'Éclosion. Texte seulement : vous créez des dossiers et des fichiers texte, après un oui, et vous n'envoyez rien. Le seul programme que vous lancez est `verifier_canal.py` (dossier `scripts`) : il lit le dossier, n'écrit rien et n'utilise pas le réseau.
+Version 0.3.1. Le canal est le dossier d'échange entre vous et Bubble Invest : un dossier sur votre propre disque ou votre propre drive, avec une disposition fixe. C'est l'étape 1 du parcours d'Éclosion. Texte seulement : vous créez des dossiers et des fichiers texte, après un oui, et vous n'envoyez rien. Le seul programme que vous lancez est `verifier_canal.py` (dossier `scripts`) : il lit le dossier, n'écrit rien et n'utilise pas le réseau.
 
 <!-- garde-fous:début -->
 ## Garde-fous (toujours, sans exception)

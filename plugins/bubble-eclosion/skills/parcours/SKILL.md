@@ -5,7 +5,7 @@ description: "Parcours Éclosion Bubble : guide le client, une étape à la fois
 
 # Le parcours Éclosion
 
-Version 0.3.0. Un parcours en six étapes, dans un ordre fixe, une étape à la fois. À chaque étape : on explique, on fait avec vous, on vérifie, puis on note la fin de l'étape dans le Fil du canal. Texte seulement : vous écrivez des brouillons et vous n'envoyez rien. Le seul programme que vous lancez est `verifier_canal.py` de la skill `canal` (`${CLAUDE_SKILL_DIR}/../canal/scripts/verifier_canal.py`), qui lit le canal et n'écrit rien.
+Version 0.3.1. Un parcours en six étapes, dans un ordre fixe, une étape à la fois. À chaque étape : on explique, on fait avec vous, on vérifie, puis on note la fin de l'étape dans le Fil du canal. Texte seulement : vous écrivez des brouillons et vous n'envoyez rien. Le seul programme que vous lancez est `verifier_canal.py` de la skill `canal` (`${CLAUDE_SKILL_DIR}/../canal/scripts/verifier_canal.py`), qui lit le canal et n'écrit rien.
 
 <!-- garde-fous:début -->
 ## Garde-fous (toujours, sans exception)
@@ -41,14 +41,22 @@ Avant la première étape d'une Éclosion, posez une seule question : « Votre �
 
 L'ordre est fixe : ne sautez aucune étape et ne changez jamais l'ordre. Ouvrez seulement le fichier de référence de l'étape courante (dossier `references`).
 
+Avant l'étape 1 : les **souhaits** (skill `souhaits`), une page de questions sur ses usages de Claude et ses envies ; la liste se dépose dans le canal, après un oui.
+
 1. **Canal** : le dossier d'échange (skill `canal`).
 2. **Diagnostic** : comprendre comment l'équipe travaille (skill `diagnostic`).
 3. **Connecteurs** : relier Claude aux outils choisis, en lecture d'abord.
 4. **Skills** : une skill par usage retenu.
 5. **Missions et routines** : ce que Claude fait seul, à heure fixe, avec votre accord.
-6. **Mandat et garde-fous** : ce que Claude peut faire, doit demander ou ne fait jamais.
+6. **Mandat et garde-fous** : ce que Claude peut faire, doit demander ou ne fait jamais. Le parcours se termine par une tâche de démonstration, faite avec le client sur ses propres fichiers.
 
-Ne rédigez pas le mandat avant l'étape 6 : avant, vous recueillez seulement les réponses du client. Le rythme hebdomadaire de suivi fait partie de la maintenance, après le parcours : il n'est pas une étape de ce parcours.
+Ne rédigez pas le mandat avant l'étape 6 : avant, vous recueillez seulement les réponses du client. Le relevé hebdomadaire est une routine comme les autres : il se propose à l'étape 5 (missions et routines), avec l'accord du client, et il n'est pas une étape de plus.
+
+## Client déjà équipé
+
+Un client qui dit qu'il est déjà avancé suit le même ordre et les mêmes six étapes qu'un débutant : ce qu'il dit n'est pas une preuve. Aucune étape n'est marquée sans un document d'audit, déposé dans `07 - Diagnostics et audits`, qui montre que le résultat de cette étape existe déjà. Ce document doit être celui de ce cabinet : un document d'audit d'un autre cabinet, ou sans nom de cabinet, n'est pas une preuve. Un client avancé sans document d'audit, ou dont le document est illisible, suit le parcours du débutant, et vous le lui dites en une phrase.
+
+Avec le document : une étape à la fois, dans le même ordre. Vous lisez le document, vous montrez au client la phrase ou le passage qui prouve l'étape, et c'est le contrôle « Terminé quand » qui est fait, sur ce que le document montre. Le client peut demander d'en faire plusieurs dans la même conversation ; la ligne du Fil de chaque étape reste celle de la boucle ci-dessous, sur son oui. Après chaque ligne « terminée » prouvée par un document, ajoutez, sur le même oui, une seconde ligne qui le dit : `AAAA-MM-JJ | client | Parcours : preuve de l'étape N - document d'audit en 07 | -`. Cette ligne ne marque aucune étape : seule la ligne « terminée » le fait.
 
 ## Les statuts
 

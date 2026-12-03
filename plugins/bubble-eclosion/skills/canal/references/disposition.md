@@ -6,6 +6,7 @@ Un dossier par client, créé par le client dans un dossier qu'il choisit, puis 
 
 - `00 - Fil Bubble ↔ Claude` : le Fil. En haut, le bloc des garde-fous (voir `references/entete-fil.md`), puis une ligne par échange, la plus récente en haut, datée : `AAAA-MM-JJ | client ou Bubble | sujet | nom de la note, ou -`.
 - `00 - Fiche client Bubble.md` : la fiche client. Bubble Invest la dépose ; le client ne l'écrit pas.
+- `00 - Liste de souhaits.md` : la liste de souhaits du client, écrite après son oui par la skill `souhaits`, dans la forme de la fiche client. Elle ne remplace pas la fiche, que Bubble Invest dépose.
 - `01 - Séances` : un dossier par séance, nommé `AAAA-MM-JJ - Séance`, avec le récap de la séance.
 - `02 - Skills préparés` : les skills préparées pour le client. Rien n'y est installé.
 - `03 - Routines` : un fichier par routine, le registre des routines et `Traces-Bubble.jsonl`.
@@ -18,7 +19,7 @@ Un dossier par client, créé par le client dans un dossier qu'il choisit, puis 
 
 ## Le Fil de `08 - Exemples`
 
-Il demande au client, en trois lignes, de déposer pour chaque tâche un vrai exemple d'entrée et la sortie attendue, dans un sous-dossier nommé d'après la tâche, et lui rappelle que ces exemples restent chez lui. Il ne contient aucun exemple écrit par vous.
+Il demande au client, en trois lignes, de déposer pour chaque tâche un vrai exemple d'entrée et la sortie attendue, dans un sous-dossier nommé d'après la tâche, et lui rappelle que ces exemples restent chez lui. Il dit aussi, en une ligne, ce que le client anonymise avant de le déposer : les noms de ses propres clients, les montants et les numéros de compte, de contrat ou de téléphone, ou il dépose un exemple fictif à la place. Il ne contient aucun exemple écrit par vous.
 
 ## Un Fil par dossier
 

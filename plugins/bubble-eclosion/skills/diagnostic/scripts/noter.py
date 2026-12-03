@@ -9,7 +9,9 @@ Usage :
   noter.py cellule P I             case de la matrice (probabilité P, impact I, de 1 à 3)
   noter.py matrice fichier.json    cases avant / après l'IA, par processus (« - » : entrée standard)
   noter.py sources DOSSIER [SECTEUR] [--relecture]  points actifs des sources validées du registre (lecture seule)
-  noter.py releve DOSSIER          comptes sur un dossier de skills (lecture seule, aucun contenu recopié)
+  noter.py matrice-cca fichier.json  total par domaine du guide (F1-F5, P1-P7), jamais dans « notes » (« - » : entrée standard)
+  noter.py releve DOSSIER [--racine RACINE]  comptes sur un dossier de skills (lecture seule, aucun contenu recopié);
+                                   avec --racine : + mesures du projet (releve_projet.py)
   noter.py pratiques -             points « code » notés par le programme, total, tri, étape de maturité
   noter.py controle -              contrôle du brouillon d'audit avant de l'écrire (entrée standard : le texte, ou
                                    {"brouillon": texte, "noms_connus": [...]} pour refuser aussi les noms lus chez le client)
@@ -218,6 +220,28 @@ def resolve_fichier(registry_path, fichier):
     return path
 
 
+def _points_matrice(dossier, e, sid, refusees):
+    """Internal sectors only (matrice-cca): the points of the source's `fichier_matrice` (domaine, no client axis).
+    Never read for a client sector. A refused or altered file is reported in `refusees`, never skipped silently."""
+    try:
+        chemin = resolve_fichier(os.path.join(dossier, "registre.json"), e.get("fichier_matrice"))
+        with open(chemin, "rb") as f:
+            brut = f.read()
+        contenu = json.loads(brut.decode("utf-8"))
+    except FichierRefuse as err:
+        refusees.append({"id": sid, "raison": f"fichier matrice : {err}"})
+        return []
+    except (OSError, ValueError):
+        refusees.append({"id": sid, "raison": "fichier matrice illisible"})
+        return []
+    attendu = e.get("matrice_sha256")
+    if attendu and hashlib.sha256(brut).hexdigest() != attendu:
+        refusees.append({"id": sid, "raison": "fichier matrice modifié depuis sa relecture (empreinte)"})
+        return []
+    liste = contenu.get("points") if isinstance(contenu, dict) else contenu
+    return [p for p in liste or [] if isinstance(p, dict)]
+
+
 def charger_sources(dossier, secteur=None, relecture=False):
     """Points actifs et notables des sources validées du registre pour un secteur. Rien n'est écrit.
 
@@ -230,8 +254,15 @@ def charger_sources(dossier, secteur=None, relecture=False):
         raise ValueError("le registre doit contenir une liste « sources »")
     secteur = (secteur or "").strip().lower() or None
     connus = sorted({t for e in entrees if isinstance(e, dict) for t in e.get("secteurs") or [] if t != "tous"})
-    sources, refusees, points = [], [], []
+    sources, refusees, points, lus = [], [], [], 0
     exclus = {"repere": 0, "hors_grille": 0, "extrait": 0, "hors_secteur": 0}
+    interne = secteur in {str(s).lower() for s in (reg.get("secteurs_internes") or [] if isinstance(reg, dict) else [])}
+    detail = []  # secteur interne seulement : chaque point écarté, avec sa raison et ses tags (aucun écart silencieux)
+
+    def ecarte(p, raison):
+        exclus[raison] += 1
+        if interne:
+            detail.append({"id": p.get("id"), "raison": raison, "tags": _tags(p.get("applicabilite"))})
     for e in entrees:
         admis = ("actif", "en_relecture") if relecture else ("actif",)
         if not isinstance(e, dict):
@@ -263,6 +294,13 @@ def charger_sources(dossier, secteur=None, relecture=False):
             refusees.append({"id": sid, "raison": "fichier de points modifié depuis sa relecture (empreinte)"})
             continue
         liste = contenu.get("points") if isinstance(contenu, dict) else contenu
+        if isinstance(contenu, dict) and not interne:
+            # Points moved to the internal matrice file are never read here; the legacy tally keeps the client counters as they were.
+            for cle, n in (contenu.get("hors_client") or {}).items():
+                if cle in exclus and isinstance(n, int) and not isinstance(n, bool) and n > 0:
+                    exclus[cle] += n
+        if interne and e.get("fichier_matrice"):
+            liste = list(liste or []) + _points_matrice(dossier, e, sid, refusees)
         libelle = e.get("libelle_client") or (f"guide {e['editeur']}" if e.get("editeur") else e.get("titre") or sid)
         avert = [] if e.get("statut") == "actif" else ["source pas encore relue : essai interne seulement"]
         if not attendu:
@@ -273,21 +311,31 @@ def charger_sources(dossier, secteur=None, relecture=False):
             if not isinstance(p, dict):
                 continue
             nature = p.get("nature")
+            lus += 1
             if nature in ("repere", "hors_grille"):
-                exclus[nature] += 1
+                ecarte(p, nature)
                 continue
             if nature != "pratique" or p.get("statut") != "actif":
-                exclus["extrait"] += 1
+                ecarte(p, "extrait")
                 continue
             tags = [t.lower() for t in _tags(p.get("applicabilite"))]
+            if not interne and not p.get("axe") and p.get("domaine"):  # point matrice-cca sans axe : jamais chez le client
+                ecarte(p, "hors_secteur")
+                continue
             if "tous" not in tags and (secteur is None or secteur not in tags):
-                exclus["hors_secteur"] += 1
+                ecarte(p, "hors_secteur")
                 continue
             sortie = {k: p.get(k) for k in CHAMPS_POINT}
             sortie.update({"source": libelle, "pages": _pages(p)})
+            if interne:  # matrice-cca needs the domain of each point; client sectors keep their exact old output
+                sortie.update({k: p[k] for k in ("domaine", "mesurable") if k in p})
             points.append(sortie)
-    return {"secteur": secteur, "secteurs_connus": connus, "sources": sources, "refusees": refusees,
-            "points": points, "exclus": exclus}
+    res = {"secteur": secteur, "secteurs_connus": connus, "sources": sources, "refusees": refusees,
+           "points": points, "exclus": exclus}
+    if interne:
+        res.update(secteur_interne=True, exclus_detail=detail,
+                   bilan_points={"lus": lus, "retenus": len(points), "exclus": len(detail)})
+    return res
 
 
 RE_RESPONSABLE = re.compile(r"^\s*(responsable|propriétaire|proprietaire|owner)\s*:\s*\S", re.I | re.M)
@@ -337,6 +385,18 @@ def releve(dossier):
         for m in mesures.values():
             m["illisibles"] = len(detail) - len(lisibles)
     return {"skills": len(detail), "illisibles": len(detail) - len(lisibles), "mesures": mesures, "detail": detail}
+
+
+def releve_avec_racine(dossier, racine):
+    """Relevé des skills + mesures d'une racine de projet (module à part : releve_projet.py, lecture seule)."""
+    import importlib.util
+    chemin = os.path.join(os.path.dirname(os.path.abspath(__file__)), "releve_projet.py")
+    spec = importlib.util.spec_from_file_location("releve_projet", chemin)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    res = releve(dossier)
+    res["mesures"].update(mod.releve_projet(racine)["mesures"])
+    return res
 
 
 def score_compte(vrai, total):
@@ -556,6 +616,95 @@ def calculer_pratiques(donnees):
             "maturite": _maturite(lignes, donnees.get("page_maturite"), donnees.get("source_maturite"))}
 
 
+# --- matrice-cca : total par domaine du guide (jamais mêlé aux 5 axes de la grille Bubble) -----------------------
+DOMAINES = [f"F{i}" for i in range(1, 6)] + [f"P{i}" for i in range(1, 8)]
+TYPES_PREUVE_CCA = ["fichier", "trace", "declaration", "code"]
+
+
+def _verdict_independant(v, note_par):
+    """A 3 needs a recorded verdict that approves (valide / OK) from a named reader other than the named scorer."""
+    return (isinstance(v, dict) and isinstance(v.get("lecteur"), str) and v["lecteur"].strip() != ""
+            and isinstance(v.get("verdict"), str) and v["verdict"].strip().casefold() in ("valide", "ok")
+            and isinstance(note_par, str) and note_par.strip() != ""
+            and v["lecteur"].strip().casefold() != note_par.strip().casefold())
+
+
+def _ligne_cca_code(p, mesures, nb_skills, motifs):
+    """Point « code » : le score vient du relevé, via _noter_point ; un score tapé est refusé, jamais un 0 par défaut."""
+    if p.get("score") is not None:
+        raise ValueError(f"point {p['id']} : score à la main refusé : le programme note ce point d'après le relevé")
+    l = {"id": p["id"], "domaine": p["domaine"], "type_preuve": "code", "preuve": "", "score": None,
+         "etat": NON_EVALUE, "avertissements": []}
+    nom = p["notation"]["mesure"]
+    if mesures is None:
+        l["raison"] = "relevé absent"
+    elif not isinstance(mesures.get(nom), dict) or mesures[nom].get("non_evalue"):
+        l["raison"] = "mesure absente/illisible"
+    elif mesures[nom].get("total") == 0:
+        l["raison"] = "rien à mesurer"  # total 0 : hors du maximum (matrice-cca seulement ; pratiques inchangé)
+    else:
+        r = _noter_point(p, mesures, nb_skills, motifs)
+        for k in ("etat", "score", "preuve", "raison", "compte"):
+            if k in r:
+                l[k] = r[k]
+        l["avertissements"] = r["avertissements"]
+    return l
+
+
+def calculer_matrice_cca(donnees):
+    if not isinstance(donnees, dict) or not isinstance(donnees.get("points"), list):
+        raise ValueError("le calcul doit contenir une liste « points »")
+    rel = donnees.get("releve") if isinstance(donnees.get("releve"), dict) else None
+    mesures = (rel.get("mesures") if isinstance(rel.get("mesures"), dict) else {}) if rel is not None else None
+    nb_skills = rel.get("skills") if rel and isinstance(rel.get("skills"), int) else 0
+    motifs = _motifs_noms(donnees.get("noms_connus") or [])
+    vus, lignes = set(), []
+    for p in donnees["points"]:
+        if not isinstance(p, dict) or not p.get("id"):
+            raise ValueError("chaque point doit avoir un « id »")
+        if p["id"] in vus:
+            raise ValueError(f"point en double : {p['id']}")
+        vus.add(p["id"])
+        if p.get("domaine") not in DOMAINES:
+            raise ValueError(f"point {p['id']} : domaine attendu parmi {', '.join(DOMAINES)}")
+        notation = p.get("notation") if isinstance(p.get("notation"), dict) else {}
+        if notation.get("type") == "code" and notation.get("mesure"):
+            lignes.append(_ligne_cca_code(p, mesures, nb_skills, motifs))
+            continue
+        if p.get("type_preuve") not in TYPES_PREUVE_CCA:
+            raise ValueError(f"point {p['id']} : type de preuve parmi {', '.join(TYPES_PREUVE_CCA)}")
+        preuve = p.get("preuve").strip() if isinstance(p.get("preuve"), str) else ""
+        l = {"id": p["id"], "domaine": p["domaine"], "type_preuve": p["type_preuve"], "preuve": preuve, "score": None,
+             "etat": NON_EVALUE, "avertissements": []}
+        score = None if p.get("score") is None else _entier(p["score"], 0, 3, f"score de {p['id']}")
+        refus = _preuve_refusee(preuve)
+        if refus:
+            l.update(preuve="", raison="preuve refusée : " + ", ".join(refus))
+        elif len(preuve) < MIN_PREUVE:
+            l["raison"] = "aucune preuve écrite"
+        elif score is None:
+            l["raison"] = "aucun score donné"
+        else:
+            if p["type_preuve"] == "declaration" and score > 1:
+                score = 1
+                l["avertissements"].append("plafonné à 1 : une déclaration seule ne vaut pas un fichier")
+            if score == 3 and not _verdict_independant(p.get("verdict_independant"),
+                                                         p.get("note_par") or donnees.get("note_par")):
+                score = 2
+                l["avertissements"].append("plafonné à 2 : un 3 demande un verdict indépendant enregistré "
+                                           "(verdict_independant : lecteur autre que note_par, verdict valide ou OK)")
+            l.update(etat="noté", score=score)
+        lignes.append(l)
+    domaines = {}
+    for d in DOMAINES:
+        dl = [l for l in lignes if l["domaine"] == d]
+        notes = [l for l in dl if l["etat"] == "noté"]
+        if dl:
+            domaines[d] = {"total": sum(l["score"] for l in notes), "maximum": 3 * len(notes), "notes": len(notes),
+                           "non_evalues": len(dl) - len(notes)}
+    return {"points": lignes, "domaines": domaines}
+
+
 # --- Contrôle du brouillon avant écriture ---------------------------------------------------------------------
 SECURITE = ("Il ne teste pas la sécurité en profondeur (accès, secrets, attaques) : ce travail appartient à des "
             "spécialistes, et cet audit ne doit pas être lu comme une garantie.")
@@ -703,6 +852,8 @@ def main(argv):
             res = calculer_notes(_lire(argv[2]))
         elif len(argv) == 3 and argv[1] == "matrice":
             res = calculer_matrice(_lire(argv[2]))
+        elif len(argv) == 3 and argv[1] == "matrice-cca":
+            res = calculer_matrice_cca(_lire(argv[2]))
         elif len(argv) == 3 and argv[1] == "pratiques":
             res = calculer_pratiques(_lire(argv[2]))
         elif argv[1:2] == ["sources"] and 3 <= len(argv) <= 5:
@@ -725,6 +876,8 @@ def main(argv):
             return 0 if res["ok"] else 1
         elif len(argv) == 3 and argv[1] == "releve":
             res = releve(argv[2])
+        elif len(argv) == 5 and argv[1] == "releve" and argv[3] == "--racine":
+            res = releve_avec_racine(argv[2], argv[4])
         elif len(argv) == 4 and argv[1] == "cellule":
             res = cellule(int(argv[2]), int(argv[3]))
         else:
