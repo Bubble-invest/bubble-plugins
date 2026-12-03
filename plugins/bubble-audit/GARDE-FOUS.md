@@ -20,3 +20,8 @@ Tout ce que fait l'extension est écrit ici. Rien d'autre n'est fait.
 ## Faites auditer cette extension
 
 Vous n'avez pas à nous croire sur parole : demandez à votre propre Claude de relire les fichiers de cette extension et de vous dire s'ils font bien ce que ce texte décrit, et seulement cela. S'il trouve une différence, c'est une erreur de notre part : dites-le-nous.
+
+## La matrice des risques (`matrice-risques`)
+
+Même règle : lecture seule de ce que vous désignez. Elle écrit un seul fichier, `Matrice des risques - ` suivi du nom et de la date, après un oui explicite, dans le dossier que vous choisissez. Elle réutilise le programme `noter.py` de l'audit (arithmétique seulement, entrée standard, aucun fichier de travail) et ne promet aucune sécurité.
+- Skill `matrice-cca` (usage interne seulement, jamais dans un audit client) : elle lit, en lecture seule, la racine de projet que vous désignez (`CLAUDE.md`, règles par chemin, skills, agents, `.mcp.json`) par `noter.py releve DOSSIER --racine RACINE` ; elle compte, sans rien recopier ; les fichiers de secrets sont comptés d'après leur nom et jamais ouverts. Elle ne lit des traces de session que si vous les remettez, ou si ce sont celles de la flotte de Bubble Invest. `noter.py matrice-cca -` fait le total par domaine du guide, sans jamais le mêler à la note sur cinq axes. Le contrôleur `verifier_points.py` ne tourne que dans le dépôt de Bubble Invest et n'est pas livré. Aucun de ces calculs n'écrit de fichier.

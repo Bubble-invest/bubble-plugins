@@ -1,0 +1,4339 @@
+{
+ "source": "ccaf",
+ "titre": "Claude Certified Architect – Foundations, Exam Guide v1.0 (Anthropic, juillet 2026)",
+ "lisez_moi": [
+  "nature : pratique (peut être notée), repere (ligne de savoir ou geste de développeur qui nourrit le conseil, jamais noté), hors_grille (titre, logistique d'examen, préparation, questions d'exemple ; raison donnée).",
+  "Règle des lignes proches : une ligne « Knowledge of » est un repere ; une ligne « Skills in » est une pratique quand un écrit du cabinet peut la montrer, un geste de session sans trace est hors_grille.",
+  "Les points de tag ingenierie ne se notent que pour un poste d'ingénierie ; les autres s'appliquent à tous, avec « non applicable » possible par jugement de l'agent."
+ ],
+ "points": [
+  {
+   "id": "ccaf-p1-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété sur chaque page (programme et nature du document).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p1-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     1
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Titre, version, date d'effet et code d'examen du guide : identification du document.",
+   "partage": null,
+   "motif": "titre",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord",
+    "motif_lecteur_desaccord": "résolu: décision produit du propriétaire, 2026-12-02 (désaccord initial du lecteur levé : titre)"
+   }
+  },
+  {
+   "id": "ccaf-p1-03",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     1
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Présentation de la certification (ce que l'examen valide) : description du programme, pas une pratique.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p1-04",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     1
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Description des scénarios de questions de l'examen : contexte d'examen, pas une pratique.",
+   "partage": null,
+   "motif": "decor_question",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p1-05",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     1
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Rôle du guide pour les candidats : mode d'emploi de l'examen.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p1-06",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     1,
+     2
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Profil du candidat visé (public et expérience attendus) : décrit une personne, pas une pratique ; les pratiques correspondantes sont reprises tâche par tâche dans la section 6.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p2-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     2
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Logistique ou règle d'examen : ne décrit aucune pratique d'un cabinet ; la ligne reste visible, non notée. Tableau des modalités de l'examen (items, durée, note de passage, coût, validité).",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p3-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     3
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Plan de l'examen : domaines et poids en pourcentage ; décrit la répartition des questions, pas une pratique.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p3-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     3
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Scénario d'examen 1 (agent de support client) : décor de questions ; les principes testés sont repris dans les tâches des domaines 1, 2 et 5.",
+   "partage": null,
+   "motif": "decor_question",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p3-03",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     3,
+     4
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Scénario d'examen 2 (génération de code) : décor de questions ; principes repris au domaine 3.",
+   "partage": null,
+   "motif": "decor_question",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p4-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     4
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Scénario d'examen 3 (recherche multi-agents) : décor de questions ; principes repris aux domaines 1, 2 et 5.",
+   "partage": null,
+   "motif": "decor_question",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p4-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     4
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Scénario d'examen 4 (productivité des développeurs) : décor de questions ; principes repris aux domaines 1, 2 et 3.",
+   "partage": null,
+   "motif": "decor_question",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p4-03",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     4
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Scénario d'examen 5 (intégration continue) : décor de questions ; principes repris aux domaines 3 et 4.",
+   "partage": null,
+   "motif": "decor_question",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p4-04",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     4
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Scénario d'examen 6 (extraction de données structurées) : décor de questions ; principes repris aux domaines 4 et 5.",
+   "partage": null,
+   "motif": "decor_question",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p5-10",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     5
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Titre et introduction de la section des objectifs détaillés : les objectifs eux-mêmes sont les points tâche par tâche.",
+   "partage": null,
+   "motif": "titre",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p5-11",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     5
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Titre de domaine : ses tâches (Task Statement) sont les points ccaf de ce domaine.",
+   "partage": null,
+   "motif": "titre",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p6-11",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     6
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Quand le contexte passe d'un agent à l'autre, le contenu est séparé des métadonnées (URL de source, nom de document, page) pour garder l'attribution.",
+   "offre": "maintenance",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre un format structuré qui sépare contenu et métadonnées de source (URL, document, page) d'un agent à l'autre. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : un modèle ou une consigne écrite impose, pour le contenu transmis, des champs séparés de source (URL, document, page) ; 3 : un échange réel d'agent à agent montre ces champs remplis jusqu'au rendu final et une autre personne a retrouvé une source depuis le rendu."
+   },
+   "axe": "fiabilite_chiffres",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Passer les résultats sous forme structurée : contenu d'un côté, source et page de l'autre.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F1",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p7-04",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     7
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Des étapes prérequises programmées bloquent l'action suivante tant que l'étape précédente n'a pas rendu un résultat vérifié (par exemple l'identité avant un remboursement).",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit ou une configuration montre que l'ordre des étapes critiques est imposé par un programme, pas par une consigne de prompt. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : la règle d'ordre est écrite (configuration, hook) pour certaines étapes critiques seulement ; 3 : chaque étape critique est bloquée par programme tant que la précédente n'a pas rendu un résultat vérifié, et une autre personne a vu un essai où le blocage joue."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Faire imposer l'ordre des étapes critiques par un programme (blocage tant que le prérequis manque).",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F1",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p7-06",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     7
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Une synthèse de passation structurée (identifiant du client, cause, montant, action recommandée) accompagne toute escalade vers une personne qui n'a pas accès à la conversation.",
+   "offre": "eclosion",
+   "preuves": [
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit (modèle de passation, exemple) liste les éléments de passation obligatoires pour la personne qui reprend. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : un modèle de passation écrit liste les éléments (client, cause, montant, action) mais n'est pas toujours rempli ; 3 : les passations réelles suivent le modèle, éléments complets, et la personne qui reprend ou un relecteur confirme qu'elle n'a pas eu à rechercher l'information."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Fixer un modèle de passation avec ses champs obligatoires.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F1",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p7-11",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     7
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Un contrôle programmé bloque les actions contraires à la politique (par exemple un remboursement au-dessus d'un seuil) et redirige vers une personne.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit ou une configuration montre un seuil appliqué par programme avec renvoi vers une validation humaine. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : le seuil et le renvoi vers une personne sont écrits (configuration, règle) sans contrôle programmé sur tous les cas ; 3 : le contrôle programmé bloque les cas au-dessus du seuil et les redirige, et une trace d'un cas bloqué a été relue par une autre personne."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Poser un seuil appliqué par programme avec renvoi vers une personne.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F1",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p7-12",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     7
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Quand une règle métier exige une conformité garantie, elle est appliquée par un programme (hook) et non par une consigne de prompt.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre, pour chaque règle à conformité garantie, un contrôle programmé plutôt qu'une consigne de prompt. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : la liste des règles à conformité garantie est écrite, avec un contrôle programmé pour certaines seulement, les autres restant en consigne de prompt ; 3 : chaque règle listée a son contrôle programmé (hook), testé, et la liste a été relue par une autre personne."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Lister les règles qui doivent être garanties et les faire appliquer par programme.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F1",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p9-12",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     9
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Titre de domaine : ses tâches (Task Statement) sont les points ccaf de ce domaine.",
+   "partage": null,
+   "motif": "titre",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p10-06",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     9,
+     10
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Un échec d'accès est distingué d'un résultat vide valide (requête réussie sans correspondance).",
+   "offre": "maintenance",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre que « accès impossible » et « aucun résultat » sont deux réponses distinctes. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : une consigne ou un schéma distingue les deux réponses pour une partie des outils seulement ; 3 : les deux réponses sont distinctes pour tous les outils, avec un essai où l'accès échoue et un où le résultat est vide, relu par une autre personne."
+   },
+   "axe": "fiabilite_chiffres",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Distinguer l'échec d'accès du résultat vide dans les réponses.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F2",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p10-11",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     10
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Chaque sous-agent n'a que les outils utiles à son rôle.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit (définition d'agent, configuration) liste pour chaque agent ses outils, limités à son rôle. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : la liste des outils est écrite pour certains agents ou dépasse le rôle de l'agent ; 3 : chaque agent a sa liste limitée à son rôle et une autre personne l'a relue ; aucun outil sans usage."
+   },
+   "axe": "donnees",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Réduire l'ensemble d'outils de chaque agent à son rôle.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F2",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "Le critère est « n'a que les outils utiles à son rôle » : un programme voit si l'agent déclare une liste d'outils (projet_agents_outils), pas si chaque outil est utile à son rôle ; une liste est nécessaire, pas suffisante. Aucune mesure ne teste ce critère : jugement."
+   }
+  },
+  {
+   "id": "ccaf-p11-07",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     11
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Les serveurs MCP partagés sont déclarés dans le fichier du projet, avec les jetons d'authentification référencés par variable d'environnement et non écrits dans le fichier.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "code",
+    "critere": "Le fichier .mcp.json du projet déclare les serveurs MCP et aucun jeton d'authentification n'y est écrit en clair (variable d'environnement seulement) ; compte des serveurs déclarés sans jeton en clair. Un .mcp.json.example n'est pas la configuration. Échelle, notée par le programme sur les comptes : 0 : aucun ; 1 : moins de la moitié ; 2 : la moitié ou plus ; 3 : tous, et un verdict indépendant enregistré (lecteur autre que celui qui note).",
+    "mesure": "projet_mcp_jetons_par_variable"
+   },
+   "axe": "donnees",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Déplacer chaque jeton vers une variable d'environnement référencée dans le fichier du projet.",
+   "applicabilite": {
+    "tags": [
+     "ingenierie"
+    ],
+    "taille": "Réservé au poste d'ingénierie : sans équipe technique, le point est non applicable."
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire et localiser la preuve"
+    ],
+    "programme": [
+     "mesure « projet_mcp_jetons_par_variable » (noter.py releve DOSSIER --racine RACINE) : Le fichier .mcp.json du projet déclare les serveurs MCP et aucun jeton d'authentification n'y est écrit en clair (variable d'environnement seulement) ; compte des serveurs déclarés sans jeton en clair. Un .mcp.json.example n'est pas la configuration. Échelle, notée par le programme sur les comptes : 0 : aucun ; 1 : moins de la moitié ; 2 : la moitié ou plus ; 3 : tous, et un verdict indépendant enregistré (lecteur autre que celui qui note).",
+     "vérifier que le relevé a pu lire la racine du projet, sinon « non évalué » ; un compte de 0 est un constat d'absence et vaut 0",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F2",
+   "mesurable": {
+    "valeur": "oui",
+    "raison": "un programme lit .mcp.json (jamais un fichier secret) et compte les serveurs dont les jetons sont des références à une variable : projet_mcp_jetons_par_variable"
+   }
+  },
+  {
+   "id": "ccaf-p11-08",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     11
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Les serveurs MCP personnels ou expérimentaux sont déclarés au niveau utilisateur, hors du dépôt partagé.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre la séparation entre serveurs partagés (projet) et personnels (utilisateur). Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : la séparation projet/utilisateur est écrite mais des serveurs personnels figurent encore dans le dépôt partagé ; 3 : aucun serveur personnel dans le dépôt, et une autre personne a vérifié la séparation dans la configuration."
+   },
+   "axe": "donnees",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Déclarer les serveurs expérimentaux au niveau utilisateur.",
+   "applicabilite": {
+    "tags": [
+     "ingenierie"
+    ],
+    "taille": "Réservé au poste d'ingénierie : sans équipe technique, le point est non applicable."
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F2",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p12-11",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     12
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Les consignes communes à l'équipe sont au niveau du projet, partagées par le contrôle de version, et non au niveau d'un seul utilisateur.",
+   "offre": "maintenance",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit (fichier de consignes du projet, historique) montre les consignes communes au niveau projet et versionnées. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : un fichier de consignes de projet existe mais une partie des consignes communes reste au niveau d'un utilisateur ; 3 : toutes les consignes communes sont dans le fichier de projet, versionné, et l'historique montre qu'une autre personne les a relues ou modifiées."
+   },
+   "axe": "maintenance",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Passer les consignes communes du niveau utilisateur au niveau projet.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F3",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p12-13",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     12
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Un gros CLAUDE.md est découpé en fichiers par thème dans .claude/rules/ (tests, conventions d'API, déploiement).",
+   "offre": "maintenance",
+   "preuves": [
+    "skills",
+    "document"
+   ],
+   "notation": {
+    "type": "code",
+    "critere": "Le CLAUDE.md du projet tient en 200 lignes au plus, ou, s'il est plus long, au moins deux fichiers .md par thème existent dans .claude/rules/ ; 1 = vrai, 0 = gros CLAUDE.md sans découpe ou pas de CLAUDE.md. Échelle, notée par le programme sur les comptes : 0 : aucun ; 1 : moins de la moitié ; 2 : la moitié ou plus ; 3 : tous, et un verdict indépendant enregistré (lecteur autre que celui qui note).",
+    "mesure": "projet_claude_md_decoupe"
+   },
+   "axe": "maintenance",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Découper le fichier de consignes en règles par thème.",
+   "applicabilite": {
+    "tags": [
+     "ingenierie"
+    ],
+    "taille": "Réservé au poste d'ingénierie : sans équipe technique, le point est non applicable."
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire et localiser la preuve"
+    ],
+    "programme": [
+     "mesure « projet_claude_md_decoupe » (noter.py releve DOSSIER --racine RACINE) : Le CLAUDE.md du projet tient en 200 lignes au plus, ou, s'il est plus long, au moins deux fichiers .md par thème existent dans .claude/rules/ ; 1 = vrai, 0 = gros CLAUDE.md sans découpe ou pas de CLAUDE.md. Échelle, notée par le programme sur les comptes : 0 : aucun ; 1 : moins de la moitié ; 2 : la moitié ou plus ; 3 : tous, et un verdict indépendant enregistré (lecteur autre que celui qui note).",
+     "vérifier que le relevé a pu lire la racine du projet, sinon « non évalué » ; un compte de 0 est un constat d'absence et vaut 0",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F3",
+   "mesurable": {
+    "valeur": "oui",
+    "raison": "un programme mesure les lignes du CLAUDE.md et compte les fichiers de .claude/rules/ : projet_claude_md_decoupe"
+   }
+  },
+  {
+   "id": "ccaf-p12-14",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     12
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Titre de domaine : ses tâches (Task Statement) sont les points ccaf de ce domaine.",
+   "partage": null,
+   "motif": "titre",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p13-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     12,
+     13
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Geste hors des 10 retenus (D2) : /memory n'est pas l'un des 10 gestes de session notés, et aucun relevé existant ne le mesure (pas de relevé « projet_claude_md_ecrit » dans le plugin).",
+   "partage": null,
+   "motif": "geste_hors_des_10_retenus",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p13-06",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     13
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Les commandes d'équipe sont créées dans le dépôt du projet pour être disponibles à tous par le contrôle de version.",
+   "offre": "maintenance",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "code",
+    "critere": "Les fichiers .md de .claude/commands/ du projet sont suivis par le dépôt git (présents dans l'index) ; compte des commandes suivies sur les commandes présentes. Sans dépôt git lisible : non évalué. Échelle, notée par le programme sur les comptes : 0 : aucun ; 1 : moins de la moitié ; 2 : la moitié ou plus ; 3 : tous, et un verdict indépendant enregistré (lecteur autre que celui qui note).",
+    "mesure": "projet_commandes_suivies"
+   },
+   "axe": "maintenance",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Mettre les commandes d'équipe dans le dépôt du projet.",
+   "applicabilite": {
+    "tags": [
+     "ingenierie"
+    ],
+    "taille": "Réservé au poste d'ingénierie : sans équipe technique, le point est non applicable."
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire et localiser la preuve"
+    ],
+    "programme": [
+     "mesure « projet_commandes_suivies » (noter.py releve DOSSIER --racine RACINE) : Les fichiers .md de .claude/commands/ du projet sont suivis par le dépôt git (présents dans l'index) ; compte des commandes suivies sur les commandes présentes. Sans dépôt git lisible : non évalué. Échelle, notée par le programme sur les comptes : 0 : aucun ; 1 : moins de la moitié ; 2 : la moitié ou plus ; 3 : tous, et un verdict indépendant enregistré (lecteur autre que celui qui note).",
+     "vérifier que le relevé a pu lire la racine du projet, sinon « non évalué » ; un compte de 0 est un constat d'absence et vaut 0",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F3",
+   "mesurable": {
+    "valeur": "oui",
+    "raison": "un programme lit l'index git (sans lancer git) et compte les commandes du projet versionnées : projet_commandes_suivies"
+   }
+  },
+  {
+   "id": "ccaf-p13-08",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     13
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Chaque skill limite les outils qu'elle peut utiliser (allowed-tools), par exemple aux écritures de fichiers, pour éviter des actions destructrices.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : le frontmatter écrit de chaque skill liste ses outils autorisés, et la liste exclut les actions destructrices non nécessaires. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : le frontmatter de certaines skills liste des outils autorisés, pas de toutes ; 3 : toutes les skills listent leurs outils, sans action destructrice inutile, et une autre personne a relu les listes."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Ajouter allowed-tools à chaque skill et retirer les outils inutiles.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F3",
+   "mesurable": {
+    "valeur": "oui",
+    "raison": "un programme compte les skills dont le frontmatter liste allowed-tools"
+   }
+  },
+  {
+   "id": "ccaf-p15-05",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     14,
+     15
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Les tests (comportement attendu, cas limites, performance) sont écrits avant l'implémentation, puis l'itération se fait en partageant leurs échecs.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit ou l'historique montre des tests antérieurs à l'implémentation couvrant comportement attendu et cas limites. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : des tests existent mais ne couvrent pas les cas limites, ou sont écrits après le code ; 3 : les tests (comportement, cas limites) précèdent l'implémentation dans l'historique, et leurs échecs ont servi à itérer avec relecture par une autre personne."
+   },
+   "axe": "robustesse_tests",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Écrire les tests avant le code et itérer sur leurs échecs.",
+   "applicabilite": {
+    "tags": [
+     "ingenierie"
+    ],
+    "taille": "Réservé au poste d'ingénierie : sans équipe technique, le point est non applicable."
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F3",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p15-07",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     14,
+     15
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Un cas de test précis (entrée et sortie attendue) corrige le traitement d'un cas limite (par exemple des valeurs nulles dans un script de migration).",
+   "offre": "maintenance",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre pour un cas limite corrigé un test avec entrée et sortie attendue. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : un cas limite corrigé a un test sans entrée ou sortie attendue précises ; 3 : chaque cas limite corrigé a un test avec entrée et sortie attendue, passant, relu par une autre personne."
+   },
+   "axe": "robustesse_tests",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Ajouter un test avec entrée et sortie attendue pour chaque cas limite corrigé.",
+   "applicabilite": {
+    "tags": [
+     "ingenierie"
+    ],
+    "taille": "Réservé au poste d'ingénierie : sans équipe technique, le point est non applicable."
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F3",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p16-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     15,
+     16
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Standards de test, critères d'un test utile et fixtures disponibles sont documentés dans CLAUDE.md pour améliorer la qualité des tests générés.",
+   "offre": "maintenance",
+   "preuves": [
+    "skills",
+    "document"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit (CLAUDE.md) documente standards de test, critères d'un test utile et fixtures. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : CLAUDE.md documente une partie seulement : standards, critères d'un test utile ou fixtures ; 3 : CLAUDE.md documente les trois, à jour, et une autre personne a relu ou utilisé ces consignes pour des tests générés."
+   },
+   "axe": "maintenance",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Documenter standards, critères et fixtures de test dans CLAUDE.md.",
+   "applicabilite": {
+    "tags": [
+     "ingenierie"
+    ],
+    "taille": "Réservé au poste d'ingénierie : sans équipe technique, le point est non applicable."
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F3",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p16-12",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     16
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Titre de domaine : ses tâches (Task Statement) sont les points ccaf de ce domaine.",
+   "partage": null,
+   "motif": "titre",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p17-13",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     17
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Les champs sont optionnels (nullables) quand le document peut ne pas contenir l'information, pour que le modèle n'invente pas de valeur afin de remplir un champ requis.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit (schéma) montre des champs nullables pour l'information possiblement absente, et un essai où l'absence donne null. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : le schéma a des champs nullables mais sans essai où l'absence donne null ; 3 : les champs possiblement absents sont nullables et un essai documenté donne null sur un document sans l'information, relu par une autre personne."
+   },
+   "axe": "fiabilite_chiffres",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Rendre nullable tout champ dont la source peut être absente et l'essayer sur un document sans ce champ.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F4",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p18-09",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     18
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "L'extraction calcule un total à côté du total déclaré dans le document et signale les écarts, avec un indicateur de conflit quand les données sources sont incohérentes.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit (schéma, essai) montre un total calculé comparé au total déclaré et un indicateur de conflit. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : l'extraction calcule un total mais sans indicateur de conflit ou sans signaler l'écart ; 3 : le total calculé est comparé au déclaré, l'indicateur de conflit est rempli sur un essai, et une autre personne a relu des écarts signalés."
+   },
+   "axe": "fiabilite_chiffres",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Extraire total calculé et total déclaré, et signaler tout écart.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F4",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p19-04",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     18,
+     19
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Le prompt est affiné sur un échantillon avant un traitement par lots de gros volumes, pour réussir du premier coup et limiter les resoumissions coûteuses.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit ou une trace montre un essai sur un échantillon avant le traitement du gros volume. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : un essai sur échantillon est mentionné sans trace de ce qui a changé dans le prompt ; 3 : une trace montre l'échantillon, le prompt affiné puis le lot, et une autre personne a relu les résultats de l'échantillon avant le lot."
+   },
+   "axe": "robustesse_tests",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Essayer le prompt sur un échantillon avant tout traitement en volume.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F4",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p19-08",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     19
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Une seconde instance indépendante de Claude relit le code produit, sans le contexte de raisonnement du générateur.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit ou une trace montre une relecture par une instance distincte, sans l'historique de génération. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : la relecture par une autre instance est prévue par écrit mais pas toujours faite ou avec l'historique de génération ; 3 : chaque code produit est relu par une instance distincte sans historique, la trace existe, et une personne contrôle des relectures."
+   },
+   "axe": "robustesse_tests",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Faire relire par une instance indépendante.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F4",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p19-12",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     19
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Titre de domaine : ses tâches (Task Statement) sont les points ccaf de ce domaine.",
+   "partage": null,
+   "motif": "titre",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p20-04",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     19,
+     20
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Les faits chiffrés d'un dossier (montants, dates, numéros, statuts) sont extraits dans un bloc de « faits du dossier » inclus dans chaque prompt, hors de l'historique résumé.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit (skill, prompt) montre un bloc de faits chiffrés du dossier réinjecté à chaque échange hors du résumé. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : un bloc de faits du dossier existe mais n'est pas réinjecté à chaque échange ou omet des champs (montants, dates, numéros, statuts) ; 3 : le bloc complet est dans chaque prompt hors du résumé, et une autre personne l'a comparé au dossier."
+   },
+   "axe": "fiabilite_chiffres",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Ajouter un bloc « faits du dossier » réinjecté hors résumé.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p20-05",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     19,
+     20
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Dans une session à plusieurs sujets, les données structurées de chaque sujet (identifiants, montants, statuts) sont conservées dans une couche de contexte séparée.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre une couche séparée de données structurées par sujet. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : une couche de données structurées existe pour certains sujets seulement ; 3 : chaque sujet a ses données (identifiants, montants, statuts) à part, et une autre personne a vérifié qu'elles ne se mélangent pas."
+   },
+   "axe": "fiabilite_chiffres",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Garder les données de chaque sujet dans une couche séparée.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p20-08",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     19,
+     20
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Les sous-agents joignent à leurs sorties structurées des métadonnées (dates, emplacements des sources, contexte méthodologique) pour une synthèse aval exacte.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre des sorties structurées avec dates, emplacements et contexte méthodologique. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : les sorties de sous-agents portent certaines métadonnées (par exemple la date) mais pas toutes ; 3 : chaque sortie a dates, emplacements des sources et contexte méthodologique, et une autre personne a retrouvé ces éléments dans la synthèse."
+   },
+   "axe": "fiabilite_chiffres",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Exiger dates, emplacements et contexte dans chaque sortie.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p20-14",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     20
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Le prompt système contient des critères d'escalade explicites, avec des exemples few-shot qui montrent quand escalader et quand résoudre seul.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit (prompt, skill) liste les critères d'escalade avec des exemples de cas à escalader et de cas à résoudre. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : des critères d'escalade sont écrits sans exemples, ou les exemples ne montrent qu'un sens ; 3 : critères et exemples des deux sens (escalader, résoudre seul) sont écrits, et une autre personne a relu des cas réels au regard d'eux."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Écrire les critères d'escalade avec deux exemples de chaque sorte.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p21-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     20,
+     21
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "La demande explicite d'un interlocuteur humain est honorée immédiatement, sans enquête préalable.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre que la demande explicite d'un humain déclenche l'escalade immédiate. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : la règle existe sans préciser l'absence d'enquête préalable ; 3 : la règle impose l'escalade immédiate, les traces montrent que c'est suivi, et une autre personne en a relu des cas."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Écrire la règle : demande d'un humain, escalade immédiate.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p21-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     20,
+     21
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "La frustration est reconnue et une résolution est proposée quand le problème est à la portée de l'agent ; l'escalade n'a lieu que si le client réitère sa préférence.",
+   "offre": "eclosion",
+   "preuves": [
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre la règle : reconnaître, proposer, escalader à la réitération. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : la règle est écrite en partie (reconnaître ou proposer, pas la réitération) ; 3 : la règle complète (reconnaître, proposer, escalader à la réitération) est écrite, suivie dans les traces et relue par une autre personne."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Écrire la règle de la frustration reconnue puis de l'escalade à la réitération.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p21-03",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     20,
+     21
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "L'agent escalade quand la politique est ambiguë ou muette sur la demande précise du client (par exemple l'alignement sur un concurrent quand la politique ne traite que les ajustements du site lui-même).",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre l'escalade prévue pour un vide ou une ambiguïté de politique. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : l'escalade est prévue pour les vides de politique en général sans cas décrit ; 3 : un vide ou une ambiguïté de politique a un cas écrit avec son escalade, et une autre personne l'a relu ou vu appliqué."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Écrire l'escalade en cas de vide ou d'ambiguïté de politique.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p21-04",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     20,
+     21
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Quand les résultats d'un outil renvoient plusieurs correspondances, l'agent demande des identifiants supplémentaires au lieu de choisir par heuristique.",
+   "offre": "eclosion",
+   "preuves": [
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre la consigne de demander un identifiant en cas de correspondances multiples. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : la consigne de demander un identifiant existe mais pas pour tous les outils concernés ; 3 : la consigne couvre tous les outils concernés, avec un cas de correspondances multiples traité ainsi dans les traces, relu par une autre personne."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Écrire la consigne de demander un identifiant en cas de doublon.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p21-10",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     21
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Les rapports d'erreur distinguent un échec d'accès d'un résultat vide valide pour que le coordinateur décide correctement.",
+   "offre": "maintenance",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre deux réponses distinctes pour « accès en échec » et « aucun résultat ». Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : les deux réponses sont distinguées dans une partie des rapports ; 3 : tous les rapports distinguent « accès en échec » et « aucun résultat » et une autre personne a vu le coordinateur agir différemment dans chaque cas."
+   },
+   "axe": "fiabilite_chiffres",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Distinguer échec d'accès et résultat vide dans les rapports.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p21-12",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     21
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "La synthèse porte des annotations de couverture qui distinguent les constats bien étayés des sujets lacunaires faute de sources disponibles.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre des annotations de couverture dans la synthèse. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : des annotations de couverture existent dans certaines synthèses seulement ; 3 : chaque synthèse annote ses constats étayés et ses lacunes faute de sources, et une autre personne a contrôlé ces annotations."
+   },
+   "axe": "fiabilite_chiffres",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Ajouter à la synthèse une annotation de couverture par sujet.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p22-04",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     21,
+     22
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Les agents tiennent des fichiers bloc-notes de leurs constats clés et s'y réfèrent pour les questions suivantes afin de contrer la dégradation du contexte.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre un fichier bloc-notes tenu pendant la session et relu pour les questions suivantes. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : un bloc-notes existe mais n'est pas relu pour les questions suivantes ; 3 : le bloc-notes est tenu pendant la session et relu pour les questions suivantes, trace à l'appui, relu par une autre personne."
+   },
+   "axe": "donnees",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Faire tenir un bloc-notes de constats clés.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p22-06",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     21,
+     22
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "La reprise sur panne repose sur des exports d'état structurés (manifestes) que le coordinateur charge à la reprise et injecte dans les prompts des agents.",
+   "offre": "maintenance",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre des exports d'état à un emplacement connu et leur chargement à la reprise. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : des exports d'état existent mais sans emplacement connu ou sans chargement écrit à la reprise ; 3 : les exports sont à un emplacement connu, chargés et injectés à la reprise, et une reprise a été essayée et relue par une autre personne."
+   },
+   "axe": "donnees",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Exporter l'état de chaque agent vers un manifeste chargé à la reprise.",
+   "applicabilite": {
+    "tags": [
+     "ingenierie"
+    ],
+    "taille": "Réservé au poste d'ingénierie : sans équipe technique, le point est non applicable."
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p22-12",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     22
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Un échantillon aléatoire stratifié des extractions à forte confiance est relu en continu pour mesurer le taux d'erreur et repérer de nouveaux motifs d'erreur.",
+   "offre": "maintenance",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit ou une trace montre un échantillon stratifié relu par une personne et son taux d'erreur. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : un échantillonnage est décrit sans stratification ou sans taux d'erreur mesuré ; 3 : un échantillon stratifié est relu en continu par une personne, avec le taux d'erreur noté à chaque relecture."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Relire chaque mois un échantillon stratifié des extractions jugées sûres.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p22-13",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     22
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "L'exactitude est analysée par type de document et par champ, pour vérifier une performance constante dans tous les segments, avant de réduire la relecture humaine.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre l'exactitude mesurée par type de document et par champ avant tout allègement de la relecture. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : l'exactitude est mesurée sur un seul niveau (document ou champ) ou sur une partie des types ; 3 : l'exactitude par type de document et par champ est écrite avant tout allègement de la relecture, et une autre personne l'a relue."
+   },
+   "axe": "fiabilite_chiffres",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Mesurer l'exactitude par type de document et par champ avant d'alléger la relecture.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p22-14",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     22
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Le modèle donne un score de confiance par champ, et les seuils de relecture sont calibrés sur des jeux de validation étiquetés.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre un jeu de validation étiqueté et des seuils de relecture calibrés dessus. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : un jeu de validation ou des seuils existent mais les seuils ne sont pas calibrés dessus ; 3 : le jeu étiqueté et les seuils calibrés dessus sont écrits, et une autre personne a relu l'étiquetage ou le calibrage."
+   },
+   "axe": "robustesse_tests",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Calibrer les seuils de relecture sur un jeu de validation étiqueté.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p22-15",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     22
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Les extractions à faible confiance ou à sources ambiguës ou contradictoires vont à la relecture humaine, en priorisant selon la capacité limitée des relecteurs.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre l'acheminement des cas à faible confiance ou contradictoires vers une personne, avec une règle de priorité. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : l'acheminement vers une personne est écrit sans règle de priorité, ou pour une partie des cas ; 3 : tous les cas à faible confiance ou contradictoires vont à une personne selon une règle de priorité, trace à l'appui, relue par une autre personne."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Écrire la règle d'acheminement vers la relecture humaine et sa priorité.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p23-05",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     23
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Les sous-agents produisent des correspondances affirmation-source structurées (URL, nom de document, extrait) que les agents aval conservent jusqu'à la synthèse.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre des correspondances affirmation-source conservées de l'amont jusqu'au rapport final. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : les correspondances affirmation-source existent en amont mais se perdent avant le rapport final ; 3 : elles sont conservées jusqu'au rapport final (URL, document, extrait) et une autre personne a retrouvé la source d'une affirmation."
+   },
+   "axe": "fiabilite_chiffres",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Exiger une paire affirmation-source dans chaque sortie et la garder dans le rapport.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p23-06",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     23
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Les rapports distinguent explicitement les constats établis des constats contestés, en gardant la caractérisation d'origine des sources et le contexte méthodologique.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre des sections séparées pour établi et contesté avec source et méthode. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : le rapport sépare établi et contesté sans source ni méthode, ou pas à chaque fois ; 3 : le rapport sépare établi et contesté avec source et méthode d'origine, et une autre personne l'a relu."
+   },
+   "axe": "fiabilite_chiffres",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Séparer établi et contesté dans chaque rapport.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p23-07",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     23
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "L'analyse de documents garde les valeurs contradictoires, explicitement annotées, et laisse le coordinateur décider du rapprochement avant la synthèse.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre des valeurs contradictoires conservées et annotées, et une décision de rapprochement par le coordinateur. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : les valeurs contradictoires sont gardées mais sans annotation ou sans décision de rapprochement ; 3 : valeurs contradictoires annotées, décision du coordinateur écrite, avant la synthèse ; une autre personne a relu la décision."
+   },
+   "axe": "fiabilite_chiffres",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Conserver et annoter les valeurs contradictoires plutôt que d'en choisir une.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p23-08",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     23
+    ]
+   },
+   "nature": "pratique",
+   "pratique": "Les sous-agents joignent la date de publication ou de collecte à leurs sorties structurées pour une lecture temporelle correcte.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Un écrit qui montre : un écrit montre une date de publication ou de collecte dans chaque sortie structurée. Déclaration seule : 1 au plus. 0 : rien ; 1 : habitude ; 2 : la date figure dans certaines sorties structurées seulement ; 3 : la date de publication ou de collecte figure dans chaque sortie et une autre personne a vu qu'elle sert à la lecture de la synthèse."
+   },
+   "axe": "fiabilite_chiffres",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Ajouter la date de publication ou de collecte à chaque sortie.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les documents écrits du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison ; « non évalué » sans emplacement lu, « non applicable » si le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation"
+    ]
+   },
+   "domaine": "F5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le critère demande de lire le contenu d'un écrit ou d'une trace et d'en juger la portée : un programme ne le tranche pas"
+   }
+  },
+  {
+   "id": "ccaf-p23-10",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     23
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Conseils de préparation à l'examen (section 7, introduction) : préparation du candidat, hors périmètre (la préparation à l'examen relève d'un autre travail).",
+   "partage": null,
+   "motif": "conseil_preparation",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p23-11",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     23
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Conseil de préparation à l'examen : exercice pour le candidat, aucune pratique du cabinet à vérifier ; hors périmètre (préparation à l'examen).",
+   "partage": null,
+   "motif": "conseil_preparation",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p23-12",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     23
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Conseil de préparation à l'examen : exercice pour le candidat, aucune pratique du cabinet à vérifier ; hors périmètre (préparation à l'examen).",
+   "partage": null,
+   "motif": "conseil_preparation",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p24-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     24
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Conseil de préparation à l'examen : exercice pour le candidat, aucune pratique du cabinet à vérifier ; hors périmètre (préparation à l'examen).",
+   "partage": null,
+   "motif": "conseil_preparation",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p24-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     24
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Conseil de préparation à l'examen : exercice pour le candidat, aucune pratique du cabinet à vérifier ; hors périmètre (préparation à l'examen).",
+   "partage": null,
+   "motif": "conseil_preparation",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p24-03",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     24
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Conseil de préparation à l'examen : exercice pour le candidat, aucune pratique du cabinet à vérifier ; hors périmètre (préparation à l'examen).",
+   "partage": null,
+   "motif": "conseil_preparation",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p24-04",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     24
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Conseil de préparation à l'examen : exercice pour le candidat, aucune pratique du cabinet à vérifier ; hors périmètre (préparation à l'examen).",
+   "partage": null,
+   "motif": "conseil_preparation",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p24-05",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     24
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Conseil de préparation à l'examen : exercice pour le candidat, aucune pratique du cabinet à vérifier ; hors périmètre (préparation à l'examen).",
+   "partage": null,
+   "motif": "conseil_preparation",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p24-06",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     24
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Introduction des exercices de préparation : préparation à l'examen, hors périmètre.",
+   "partage": null,
+   "motif": "conseil_preparation",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p24-07",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     24,
+     25
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Exercice de préparation à l'examen (objectif, étapes, domaines renforcés) : entraînement du candidat, hors périmètre ; les principes sont repris aux tâches des domaines.",
+   "partage": null,
+   "motif": "conseil_preparation",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p25-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     25
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Exercice de préparation à l'examen (objectif, étapes, domaines renforcés) : entraînement du candidat, hors périmètre ; les principes sont repris aux tâches des domaines.",
+   "partage": null,
+   "motif": "conseil_preparation",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p25-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     25,
+     26
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Exercice de préparation à l'examen (objectif, étapes, domaines renforcés) : entraînement du candidat, hors périmètre ; les principes sont repris aux tâches des domaines.",
+   "partage": null,
+   "motif": "conseil_preparation",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p26-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     26
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Exercice de préparation à l'examen (objectif, étapes, domaines renforcés) : entraînement du candidat, hors périmètre ; les principes sont repris aux tâches des domaines.",
+   "partage": null,
+   "motif": "conseil_preparation",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p27-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     27
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Introduction des questions d'exemple : format de l'examen, pas une pratique.",
+   "partage": null,
+   "motif": "decor_question",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p27-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     27
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'examen d'exemple 1 (énoncé, options, réponse et explication) : item de test, pas une pratique ; le principe testé est repris à la tâche 1.4 et 1.5.",
+   "partage": null,
+   "motif": "exemple_reponse_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord",
+    "motif_lecteur_desaccord": "résolu: décision produit du propriétaire, 2026-12-02 (désaccord initial du lecteur levé : exemple_reponse_examen)"
+   }
+  },
+  {
+   "id": "ccaf-p27-03",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     27,
+     28
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'examen d'exemple 2 (énoncé, options, réponse et explication) : item de test, pas une pratique ; le principe testé est repris à la tâche 2.1.",
+   "partage": null,
+   "motif": "exemple_reponse_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord",
+    "motif_lecteur_desaccord": "résolu: décision produit du propriétaire, 2026-12-02 (désaccord initial du lecteur levé : exemple_reponse_examen)"
+   }
+  },
+  {
+   "id": "ccaf-p28-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     28
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'examen d'exemple 3 (énoncé, options, réponse et explication) : item de test, pas une pratique ; le principe testé est repris à la tâche 5.2.",
+   "partage": null,
+   "motif": "exemple_reponse_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord",
+    "motif_lecteur_desaccord": "résolu: décision produit du propriétaire, 2026-12-02 (désaccord initial du lecteur levé : exemple_reponse_examen)"
+   }
+  },
+  {
+   "id": "ccaf-p28-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     28,
+     29
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'examen d'exemple 4 (énoncé, options, réponse et explication) : item de test, pas une pratique ; le principe testé est repris à la tâche 3.2.",
+   "partage": null,
+   "motif": "exemple_reponse_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord",
+    "motif_lecteur_desaccord": "résolu: décision produit du propriétaire, 2026-12-02 (désaccord initial du lecteur levé : exemple_reponse_examen)"
+   }
+  },
+  {
+   "id": "ccaf-p29-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     29
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'examen d'exemple 5 (énoncé, options, réponse et explication) : item de test, pas une pratique ; le principe testé est repris à la tâche 3.4.",
+   "partage": null,
+   "motif": "exemple_reponse_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord",
+    "motif_lecteur_desaccord": "résolu: décision produit du propriétaire, 2026-12-02 (désaccord initial du lecteur levé : exemple_reponse_examen)"
+   }
+  },
+  {
+   "id": "ccaf-p29-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     29,
+     30
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'examen d'exemple 6 (énoncé, options, réponse et explication) : item de test, pas une pratique ; le principe testé est repris à la tâche 3.3.",
+   "partage": null,
+   "motif": "exemple_reponse_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord",
+    "motif_lecteur_desaccord": "résolu: décision produit du propriétaire, 2026-12-02 (désaccord initial du lecteur levé : exemple_reponse_examen)"
+   }
+  },
+  {
+   "id": "ccaf-p30-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     30
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'examen d'exemple 7 (énoncé, options, réponse et explication) : item de test, pas une pratique ; le principe testé est repris à la tâche 1.2.",
+   "partage": null,
+   "motif": "exemple_reponse_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord",
+    "motif_lecteur_desaccord": "résolu: décision produit du propriétaire, 2026-12-02 (désaccord initial du lecteur levé : exemple_reponse_examen)"
+   }
+  },
+  {
+   "id": "ccaf-p30-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     30,
+     31
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'examen d'exemple 8 (énoncé, options, réponse et explication) : item de test, pas une pratique ; le principe testé est repris à la tâche 2.2 et 5.3.",
+   "partage": null,
+   "motif": "exemple_reponse_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord",
+    "motif_lecteur_desaccord": "résolu: décision produit du propriétaire, 2026-12-02 (désaccord initial du lecteur levé : exemple_reponse_examen)"
+   }
+  },
+  {
+   "id": "ccaf-p31-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     31
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'examen d'exemple 9 (énoncé, options, réponse et explication) : item de test, pas une pratique ; le principe testé est repris à la tâche 2.3.",
+   "partage": null,
+   "motif": "exemple_reponse_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord",
+    "motif_lecteur_desaccord": "résolu: décision produit du propriétaire, 2026-12-02 (désaccord initial du lecteur levé : exemple_reponse_examen)"
+   }
+  },
+  {
+   "id": "ccaf-p31-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     31,
+     32
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'examen d'exemple 10 (énoncé, options, réponse et explication) : item de test, pas une pratique ; le principe testé est repris à la tâche 3.6.",
+   "partage": null,
+   "motif": "exemple_reponse_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord",
+    "motif_lecteur_desaccord": "résolu: décision produit du propriétaire, 2026-12-02 (désaccord initial du lecteur levé : exemple_reponse_examen)"
+   }
+  },
+  {
+   "id": "ccaf-p32-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     32
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'examen d'exemple 11 (énoncé, options, réponse et explication) : item de test, pas une pratique ; le principe testé est repris à la tâche 4.5.",
+   "partage": null,
+   "motif": "exemple_reponse_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord",
+    "motif_lecteur_desaccord": "résolu: décision produit du propriétaire, 2026-12-02 (désaccord initial du lecteur levé : exemple_reponse_examen)"
+   }
+  },
+  {
+   "id": "ccaf-p32-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     32,
+     33
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'examen d'exemple 12 (énoncé, options, réponse et explication) : item de test, pas une pratique ; le principe testé est repris à la tâche 1.6 et 4.6.",
+   "partage": null,
+   "motif": "exemple_reponse_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord",
+    "motif_lecteur_desaccord": "résolu: décision produit du propriétaire, 2026-12-02 (désaccord initial du lecteur levé : exemple_reponse_examen)"
+   }
+  },
+  {
+   "id": "ccaf-p33-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     33
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Logistique ou règle d'examen : ne décrit aucune pratique d'un cabinet ; la ligne reste visible, non notée. Mode de notation de l'examen (note de passage, rapport de résultats).",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p33-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     33,
+     34
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Logistique ou règle d'examen : ne décrit aucune pratique d'un cabinet ; la ligne reste visible, non notée. Inscription et planification.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p34-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     34
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Logistique ou règle d'examen : ne décrit aucune pratique d'un cabinet ; la ligne reste visible, non notée. Politique d'identification.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p34-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     34
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Logistique ou règle d'examen : ne décrit aucune pratique d'un cabinet ; la ligne reste visible, non notée. Aménagements.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p34-03",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     34
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Logistique ou règle d'examen : ne décrit aucune pratique d'un cabinet ; la ligne reste visible, non notée. Politique de nouvelle tentative.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p34-04",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     34
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Logistique ou règle d'examen : ne décrit aucune pratique d'un cabinet ; la ligne reste visible, non notée. Absence et retard.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p35-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     35
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Logistique ou règle d'examen : ne décrit aucune pratique d'un cabinet ; la ligne reste visible, non notée. Déroulement de l'examen et règles de conduite.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p35-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     35
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Logistique ou règle d'examen : ne décrit aucune pratique d'un cabinet ; la ligne reste visible, non notée. Confidentialité et accord de non-divulgation.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p35-03",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     35,
+     36
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Logistique ou règle d'examen : ne décrit aucune pratique d'un cabinet ; la ligne reste visible, non notée. Maintien et renouvellement de la certification.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p36-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     36
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Logistique ou règle d'examen : ne décrit aucune pratique d'un cabinet ; la ligne reste visible, non notée. Assistance aux candidats.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p36-02",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     36
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Logistique ou règle d'examen : ne décrit aucune pratique d'un cabinet ; la ligne reste visible, non notée. Recours et plaintes.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p36-03",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     36
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Logistique ou règle d'examen : ne décrit aucune pratique d'un cabinet ; la ligne reste visible, non notée. Données personnelles des candidats.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p36-04",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     36,
+     37
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Annexe : liste des technologies et concepts pouvant apparaître à l'examen ; recoupe les objectifs de la section 6 sans rien ajouter à vérifier chez un cabinet.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p37-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     37,
+     38
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Annexe : sujets explicitement dans le périmètre de l'examen ; recoupe les objectifs de la section 6.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p38-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     38,
+     39
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Annexe : sujets hors périmètre de l'examen ; sert à délimiter l'examen, pas une pratique.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccaf-p39-01",
+   "source": {
+    "id": "ccaf",
+    "pages": [
+     39
+    ]
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Contrôle de version du document (versions 0.1, 0.2 et 1.0) : historique du guide.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  }
+ ],
+ "hors_client": {
+  "extrait": 76,
+  "hors_grille": 10,
+  "repere": 113
+ }
+}
