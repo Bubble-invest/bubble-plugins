@@ -2,6 +2,9 @@
  "lisez_moi": [
   "type : ebook, page_web ou document. Une source hors ebook (pratique publiée par Anthropic ou par un praticien) nomme aussi url, auteur et date."
  ],
+ "secteurs_internes": [
+  "ingenierie"
+ ],
  "sources": [
   {
    "id": "aif",
@@ -27,6 +30,44 @@
    "points_sha256": "6972611915f61d52b392cc57146562fa7ec9b10b29ef09174d016a53fa4bed10",
    "page_maturite": 5,
    "statut": "actif"
+  },
+  {
+   "id": "ccaf",
+   "type": "document",
+   "titre": "Claude Certified Architect – Foundations, Exam Guide (version 1.0)",
+   "libelle_client": "guide de certification Anthropic",
+   "editeur": "Anthropic",
+   "edition": "2026-07",
+   "secteurs": [
+    "tous"
+   ],
+   "langue": "en",
+   "url": "Anthropic Partner Academy, page de la certification (le guide ne donne pas d'adresse)",
+   "auteur": "Anthropic",
+   "date": "2026-07",
+   "fichier": "ccaf.points.json",
+   "points_sha256": "4c6958758dc2cb9048b9f1e36924c48ae3a7d1d9eff5037c7a03b74876ca49e6",
+   "page_maturite": null,
+   "statut": "actif"
+  },
+  {
+   "id": "ccap",
+   "type": "document",
+   "titre": "Claude Certified Architect – Professional, Exam Guide (version 1.1, code CCAR-P)",
+   "libelle_client": "guide Anthropic",
+   "editeur": "Anthropic",
+   "edition": "1.1 (2026-12-07)",
+   "secteurs": [
+    "tous"
+   ],
+   "langue": "en",
+   "fichier": "ccap.points.json",
+   "points_sha256": "d2aa7d41338401f378e0eafb3c82b3d4c49832e3a3c0548aed0e3c02997948cf",
+   "page_maturite": null,
+   "statut": "actif",
+   "url": "guide PDF d'Anthropic (pas d'adresse publique vérifiée)",
+   "auteur": "Anthropic",
+   "date": "2026-12-07"
   }
  ]
 }

@@ -1,0 +1,2090 @@
+{
+ "source": "ccap",
+ "titre": "Claude Certified Architect – Professional, guide d'examen (Anthropic, version 1.1, effective le 7 décembre 2026, code CCAR-P)",
+ "lisez_moi": [
+  "nature : pratique (peut être notée), repere (fait ou choix d'architecte qui nourrit le conseil, jamais noté ; ici surtout les objectifs qui ne valent que pour une équipe de développement), hors_grille (logistique d'examen, titres ; raison donnée).",
+  "statut : actif (noté par l'audit) ou extrait (visible, pas noté). Un objectif qui ne rejoint un des cinq axes que de loin reste extrait, avec sa raison : « Ajustement d'axe lâche » ; il n'est jamais rendu actif sous l'axe le plus proche.",
+  "partage : voir ai-investment-firm.points.json (agent lit, localise et juge ; programme compte, contrôle et additionne).",
+  "Le guide est celui d'un diplôme pour architectes techniques : les objectifs sont rédigés comme des analyses de cas. Les points sont reformulés pour ce qu'un cabinet peut montrer (skills, registre, traces, documents)."
+ ],
+ "points": [
+  {
+   "id": "ccap-p1-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     1
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p1-02",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     1
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Titre de la couverture, version 1.1, date d'entrée en vigueur et code de l'examen CCAR-P : identification du document.",
+   "partage": null,
+   "motif": "titre",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p1-03",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     1
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 1 : présentation de la certification et de son public (contexte). Aucune pratique d'un cabinet n'en découle.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p1-04",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     1
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 2, objet et valeur du diplôme : description du programme, pas une pratique.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p1-05",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     1,
+     2
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Liste des sept domaines de compétence que le diplôme atteste ; elle résume les domaines 1 à 7 du plan d'examen, dont chaque objectif est un point à part (fusion écrite ici).",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p2-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     2
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p2-02",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     2
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 3 : public visé (profils, années d'expérience, secteurs). Description du candidat, pas une pratique.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p3-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     3
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p3-02",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     3
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Outils que le candidat type utilise chaque jour (plateformes et surfaces de déploiement) : profil du candidat, pas une pratique.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p3-03",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     3
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 4 : fiche de l'examen (nombre de questions, durée, frais, note de passage, validité). Logistique d'examen, hors audit.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p4-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     4
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p4-02",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     4
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 5, introduction du plan d'examen : explication des pondérations par domaine.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p4-03",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     4
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Tableau des sept domaines et de leurs pondérations (total 100 %) : poids d'examen, aucune pratique.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p4-04",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     4
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Introduction aux objectifs détaillés par domaine (les objectifs eux-mêmes sont des points à part).",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p4-05",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     4
+    ],
+    "c": []
+   },
+   "nature": "pratique",
+   "pratique": "Pour un processus décrit, le cabinet a écrit ce que Claude fait, ce que les personnes gardent et ce qui se fait à deux, et justifie chaque choix par la réversibilité, l'enjeu et la personne qui répond.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "registre",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Ici : la répartition est écrite étape par étape (skill, registre des routines ou document). 0 : rien d'écrit ni de pratiqué ; 1 : une habitude ou une déclaration seule (plafond 1) ; 2 : répartition écrite étape par étape, sans justification par réversibilité, enjeu et responsable ; 3 : chaque étape justifiée sur ces trois points et relue par une autre personne."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Écrire, pour chaque étape d'un processus, qui la fait (Claude, une personne, les deux) et pourquoi : peut-on la défaire, que risque-t-on, qui en répond.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les skills, le registre, les documents et la réponse du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison",
+     "dire « non évalué » quand aucun emplacement n'a pu être lu, « non applicable » quand le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; un constat d'absence dans un emplacement lu (« le registre n'a pas de … ») est une preuve et peut valoir 0 ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation dans le rapport d'audit"
+    ]
+   },
+   "domaine": "P1",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "la justification de chaque étape se juge à la lecture"
+   }
+  },
+  {
+   "id": "ccap-p5-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     5
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p6-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     6
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p6-06",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     6
+    ],
+    "c": []
+   },
+   "nature": "pratique",
+   "pratique": "Les outils branchés à un agent ou à un sous-agent sont réduits au nécessaire : chaque connexion superflue est retirée, limitée en portée, ou remplacée par un accès qui charge moins de contexte.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "registre",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Ici : la liste des outils et accès de chaque skill ou agent est écrite et chaque ligne est justifiée par un usage. 0 : rien d'écrit ni de pratiqué ; 1 : une habitude ou une déclaration seule (plafond 1) ; 2 : liste écrite des outils et accès par skill ou agent, avec des accès sans usage nommé ; 3 : aucun accès sans usage nommé, liste relue par une autre personne."
+   },
+   "axe": "donnees",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Lister les outils et accès de chaque skill, retirer ceux dont aucun pas de la skill ne se sert, limiter les autres (lecture seule, dossier précis).",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les skills, le registre, les documents et la réponse du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison",
+     "dire « non évalué » quand aucun emplacement n'a pu être lu, « non applicable » quand le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; un constat d'absence dans un emplacement lu (« le registre n'a pas de … ») est une preuve et peut valoir 0 ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation dans le rapport d'audit"
+    ]
+   },
+   "domaine": "P3",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "Le critère est de retirer ou limiter chaque connexion superflue d'un agent : la nécessité d'une connexion pour le rôle de l'agent n'est pas lisible par un programme (un en-tête d'outils ne dit pas lesquels sont superflus) : jugement."
+   }
+  },
+  {
+   "id": "ccap-p6-07",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     6
+    ],
+    "c": []
+   },
+   "nature": "pratique",
+   "pratique": "Pour une intégration, le cabinet a repéré les risques d'exposition d'identifiants et d'élévation de privilèges et a prévu une parade pour chacun.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "registre",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Ici : un écrit liste, par intégration, où vit chaque identifiant (jamais sa valeur) et qui y accède, avec la parade prévue pour chaque risque. 0 : rien d'écrit ni de pratiqué ; 1 : une habitude ou une déclaration seule (plafond 1) ; 2 : écrit qui liste où vit chaque identifiant, sans la parade de chaque risque ou pour une partie des intégrations ; 3 : une parade par risque et par intégration, relue par une autre personne."
+   },
+   "axe": "donnees",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Pour chaque connexion, écrire où est rangé l'identifiant, qui peut s'en servir, et ce qui l'empêche d'être exposé ou élargi.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les skills, le registre, les documents et la réponse du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison",
+     "dire « non évalué » quand aucun emplacement n'a pu être lu, « non applicable » quand le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; un constat d'absence dans un emplacement lu (« le registre n'a pas de … ») est une preuve et peut valoir 0 ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation dans le rapport d'audit"
+    ]
+   },
+   "domaine": "P3",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le risque d'exposition d'identifiants se juge à la lecture de l'intégration"
+   }
+  },
+  {
+   "id": "ccap-p7-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     7
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p7-07",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     7
+    ],
+    "c": []
+   },
+   "nature": "pratique",
+   "pratique": "Après un échec arrivé en production, le cabinet regarde quelle dimension (exactitude, ancrage dans les sources, délai, coût, sûreté, sécurité) ou quelle cible de notation manquait à ses essais, et ajoute la mesure qui l'aurait vu avant la mise en service.",
+   "offre": "maintenance",
+   "preuves": [
+    "skills",
+    "traces",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Ici : pour un échec réel, un écrit nomme la dimension absente des essais et l'essai ajouté. 0 : rien d'écrit ni de pratiqué ; 1 : une habitude ou une déclaration seule (plafond 1) ; 2 : un écrit nomme la dimension absente des essais sans l'essai ajouté ; 3 : l'essai ajouté est écrit, rejoué, et relu par une autre personne."
+   },
+   "axe": "robustesse_tests",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Après un échec, ajouter à la skill un essai qui l'aurait attrapé et noter la dimension qui manquait.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les skills, le registre, les documents et la réponse du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison",
+     "dire « non évalué » quand aucun emplacement n'a pu être lu, « non applicable » quand le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; un constat d'absence dans un emplacement lu (« le registre n'a pas de … ») est une preuve et peut valoir 0 ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation dans le rapport d'audit"
+    ]
+   },
+   "domaine": "P4",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "la dimension d'évaluation manquante se juge sur un échec réel"
+   }
+  },
+  {
+   "id": "ccap-p7-08",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     7
+    ],
+    "c": []
+   },
+   "nature": "pratique",
+   "pratique": "Les essais d'une skill sont tirés d'un processus réel du cabinet : le cabinet sait quelle part du processus sert d'essai pour une décision (changer de modèle, changer une consigne, autoriser une mise en service), déduit le critère de réussite du résultat attendu par le métier et couvre les cas réellement rencontrés.",
+   "offre": "maintenance",
+   "preuves": [
+    "skills",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Ici : les essais d'une skill sont écrits à partir de cas du métier, avec un critère de réussite tiré du résultat attendu. 0 : rien d'écrit ni de pratiqué ; 1 : une habitude ou une déclaration seule (plafond 1) ; 2 : essais écrits sans lien au résultat métier ; 3 : essais liés au résultat attendu, tirés de cas réellement rencontrés, relus par une autre personne."
+   },
+   "axe": "robustesse_tests",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Écrire les essais à partir de vrais dossiers du cabinet, avec le résultat qu'un métier jugerait bon.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les skills, le registre, les documents et la réponse du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison",
+     "dire « non évalué » quand aucun emplacement n'a pu être lu, « non applicable » quand le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; un constat d'absence dans un emplacement lu (« le registre n'a pas de … ») est une preuve et peut valoir 0 ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation dans le rapport d'audit"
+    ]
+   },
+   "domaine": "P4",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "le lien entre essai et processus réel se juge à la lecture"
+   }
+  },
+  {
+   "id": "ccap-p8-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     8
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p8-06",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     8
+    ],
+    "c": []
+   },
+   "nature": "pratique",
+   "pratique": "Avant de changer de version de modèle, le cabinet regarde le calendrier de retrait et les résultats de non-régression, puis choisit sa réponse (figer la version, retoucher les consignes, refaire la référence des essais ou différer) pour gérer la dérive de comportement dans le délai.",
+   "offre": "evolution",
+   "preuves": [
+    "skills",
+    "registre",
+    "traces",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Ici : la version de modèle utilisée est notée par skill et, au dernier changement de version, les essais ont été rejoués avant bascule, avec la trace du résultat. 0 : rien d'écrit ni de pratiqué ; 1 : une habitude ou une déclaration seule (plafond 1) ; 2 : version notée par skill, sans trace de rejeu des essais au dernier changement ; 3 : essais rejoués avant bascule, trace du résultat relue par une autre personne."
+   },
+   "axe": "maintenance",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Noter le modèle et la date de retrait par skill ; à chaque changement, rejouer les essais avant de basculer.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les skills, le registre, les documents et la réponse du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison",
+     "dire « non évalué » quand aucun emplacement n'a pu être lu, « non applicable » quand le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; un constat d'absence dans un emplacement lu (« le registre n'a pas de … ») est une preuve et peut valoir 0 ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation dans le rapport d'audit"
+    ]
+   },
+   "domaine": "P4",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "l'état de préparation d'une migration se juge sur le calendrier et les essais"
+   }
+  },
+  {
+   "id": "ccap-p8-07",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     8
+    ],
+    "c": []
+   },
+   "nature": "pratique",
+   "pratique": "Face à un chemin d'usage abusif décrit, le cabinet place le contrôle qui le ferme sans dégrader l'usage légitime prévu.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "registre",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Ici : un écrit décrit un chemin d'abus (par exemple un envoi non voulu) et le contrôle placé, avec l'usage légitime qu'il laisse passer. 0 : rien d'écrit ni de pratiqué ; 1 : une habitude ou une déclaration seule (plafond 1) ; 2 : chemin d'abus et contrôle décrits sans l'usage légitime qu'il laisse passer ; 3 : usage légitime nommé et contrôle vérifié par un essai relu par une autre personne."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Pour chaque envoi ou écriture, écrire comment un mauvais usage passerait et quel contrôle le bloque sans gêner l'usage normal.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les skills, le registre, les documents et la réponse du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison",
+     "dire « non évalué » quand aucun emplacement n'a pu être lu, « non applicable » quand le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; un constat d'absence dans un emplacement lu (« le registre n'a pas de … ») est une preuve et peut valoir 0 ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation dans le rapport d'audit"
+    ]
+   },
+   "domaine": "P5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "la place d'un contrôle face à un abus se juge à la lecture"
+   }
+  },
+  {
+   "id": "ccap-p9-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     9
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p9-03",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     9
+    ],
+    "c": []
+   },
+   "nature": "pratique",
+   "pratique": "Dans un flux d'agent qui comporte des actions irréversibles ou à fort enjeu, le cabinet a placé les points de validation humaine là où il faut et ils arrêtent l'exécution sans bloquer les chemins à risque acceptable.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "registre",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Ici : un écrit place les validations par étape selon l'irréversibilité et l'enjeu. 0 : rien d'écrit ni de pratiqué ; 1 : une habitude ou une déclaration seule (plafond 1) ; 2 : validations placées avec des écarts (étapes sans risque validées ou à enjeu sans validation) ; 3 : placement sans écart, relu par une autre personne."
+   },
+   "axe": "garde_fous_humains",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Pour chaque flux, marquer les étapes irréversibles ou à fort enjeu et y mettre une validation humaine ; laisser passer les autres.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les skills, le registre, les documents et la réponse du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison",
+     "dire « non évalué » quand aucun emplacement n'a pu être lu, « non applicable » quand le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; un constat d'absence dans un emplacement lu (« le registre n'a pas de … ») est une preuve et peut valoir 0 ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation dans le rapport d'audit"
+    ]
+   },
+   "domaine": "P5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "la place d'un point de contrôle humain se juge à la lecture"
+   }
+  },
+  {
+   "id": "ccap-p9-04",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     9
+    ],
+    "c": []
+   },
+   "nature": "pratique",
+   "pratique": "Face à une obligation de conformité donnée, le cabinet compare les contrôles d'architecture possibles (résidence des données et surface de déploiement, durée de conservation et conservation nulle, détection et masquage de données personnelles, journal d'audit, isolation entre clients) et retient l'ensemble qui prouve le respect de l'obligation.",
+   "offre": "eclosion",
+   "preuves": [
+    "skills",
+    "registre",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Ici : pour une obligation écrite (par exemple confidentialité des données clients), un écrit nomme les contrôles retenus et ce qui prouve chacun. 0 : rien d'écrit ni de pratiqué ; 1 : une habitude ou une déclaration seule (plafond 1) ; 2 : contrôles nommés sans ce qui prouve chacun ; 3 : chaque contrôle a sa preuve (configuration, contrat, trace) relue par une autre personne."
+   },
+   "axe": "donnees",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Pour chaque obligation de conformité du cabinet, écrire les contrôles en place et la pièce qui le prouve (réglage, journal).",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les skills, le registre, les documents et la réponse du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison",
+     "dire « non évalué » quand aucun emplacement n'a pu être lu, « non applicable » quand le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; un constat d'absence dans un emplacement lu (« le registre n'a pas de … ») est une preuve et peut valoir 0 ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation dans le rapport d'audit"
+    ]
+   },
+   "domaine": "P5",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "l'adéquation d'un contrôle à une obligation se juge à la lecture"
+   }
+  },
+  {
+   "id": "ccap-p9-08",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     9
+    ],
+    "c": []
+   },
+   "nature": "pratique",
+   "pratique": "Quand un système Claude passe à l'équipe qui l'exploite, le dossier de passation contient les hypothèses, les dépendances et le guide d'exploitation, et ce qui manque est repéré et comblé par un écrit.",
+   "offre": "maintenance",
+   "preuves": [
+    "skills",
+    "registre",
+    "document",
+    "declaration"
+   ],
+   "notation": {
+    "type": "jugement",
+    "critere": "Ici : un dossier de passation écrit (document, registre) liste hypothèses, dépendances et marche à suivre pour reprendre. 0 : rien d'écrit ni de pratiqué ; 1 : une habitude ou une déclaration seule (plafond 1) ; 2 : dossier écrit auquel manque l'un des trois éléments (hypothèses, dépendances, marche à suivre) ; 3 : dossier complet, relu par l'équipe qui reprend ou par une autre personne."
+   },
+   "axe": "maintenance",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Pour chaque skill ou routine, tenir une fiche : hypothèses, dépendances, comment la relancer, qui la tient.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire les skills, le registre, les documents et la réponse du cabinet et localiser la preuve",
+     "juger 0 à 3 selon le critère du point et l'échelle de la grille Bubble, avec sa raison",
+     "dire « non évalué » quand aucun emplacement n'a pu être lu, « non applicable » quand le point ne concerne pas le cabinet"
+    ],
+    "programme": [
+     "vérifier que chaque note porte une preuve localisée ; un constat d'absence dans un emplacement lu (« le registre n'a pas de … ») est une preuve et peut valoir 0 ; sans emplacement lu, « non évalué »",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation dans le rapport d'audit"
+    ]
+   },
+   "domaine": "P6",
+   "mesurable": {
+    "valeur": "non",
+    "raison": "la complétude d'un dossier de passation se juge à la lecture"
+   }
+  },
+  {
+   "id": "ccap-p10-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     10
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p10-04",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     10
+    ],
+    "c": []
+   },
+   "nature": "pratique",
+   "pratique": "Chaque skill ou routine produite avec l'IA a une personne responsable nommée qui en répond.",
+   "offre": "maintenance",
+   "preuves": [
+    "skills",
+    "registre",
+    "document"
+   ],
+   "notation": {
+    "type": "code",
+    "critere": "Pour chaque skill, le registre ou la skill porte le nom d'un responsable (fonction, pas de nom dans le rapport) ; compte des skills sans responsable.",
+    "mesure": "skills_avec_proprietaire"
+   },
+   "axe": "maintenance",
+   "niveau": null,
+   "prealable": false,
+   "piste": "Ajouter une ligne « responsable » dans chaque skill ou dans le registre des routines.",
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "actif",
+   "verifie_le": "2026-12-02",
+   "raison": null,
+   "partage": {
+    "agent": [
+     "lire et localiser la preuve"
+    ],
+    "programme": [
+     "mesure « skills_avec_proprietaire » (noter.py releve) : Pour chaque skill, le registre ou la skill porte le nom d'un responsable (fonction, pas de nom dans le rapport) ; compte des skills sans responsable.",
+     "vérifier que le relevé a pu lire le dossier des skills, sinon « non évalué » ; un compte de 0 est un constat d'absence et vaut 0",
+     "refuser une preuve qui contient un nom de personne, un nom de fichier client ou un montant",
+     "calculer le total par axe et la part des points évalués (noter.py)",
+     "enregistrer la note, sa preuve et sa localisation dans le rapport d'audit"
+    ]
+   },
+   "domaine": "P7",
+   "mesurable": {
+    "valeur": "oui",
+    "raison": "skills_avec_proprietaire de noter.py releve compte déjà les skills avec responsable"
+   }
+  },
+  {
+   "id": "ccap-p10-05",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     10,
+     11
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 6 : conseils de préparation à l'examen (cours, lecture de la documentation, mise en production, pratique, questions d'exemple). Préparation du candidat, hors audit d'un cabinet.",
+   "partage": null,
+   "motif": "conseil_preparation",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p11-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     11
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p11-02",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     11
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 7, introduction aux questions d'exemple : explication d'usage des exemples.",
+   "partage": null,
+   "motif": "decor_question",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p11-03",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     11
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'exemple 1 (domaine 1) : item d'examen illustratif, pas une pratique ; l'objectif correspondant (choix de surface de déploiement) est repris à la page 5.",
+   "partage": null,
+   "motif": "decor_question",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p12-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     12
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p12-02",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     12
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'exemple 2 (domaine 3) : item d'examen illustratif, pas une pratique ; l'objectif correspondant (parades de fiabilité) est repris à la page 7.",
+   "partage": null,
+   "motif": "decor_question",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p12-03",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     12
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Question d'exemple 3 (domaine 5) : item d'examen illustratif, pas une pratique ; l'objectif correspondant (points de validation humaine) est repris à la page 9.",
+   "partage": null,
+   "motif": "decor_question",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p13-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     13
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p13-02",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     13
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Titre du corrigé des questions d'exemple.",
+   "partage": null,
+   "motif": "titre",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p13-06",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     13,
+     14
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 8 : mode de notation de l'examen (référentiel fixe, seuil de 720, questions non notées, rapport de résultat). Logistique d'examen.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p14-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     14
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p14-02",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     14
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 9 : inscription, planification, annulation et remboursement. Logistique d'examen.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p15-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     15
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p15-02",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     15
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 10 : règles d'identité, d'aménagements, de repassage et d'absence. Règlement d'examen.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p15-03",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     15,
+     16
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 11 : déroulement du jour d'examen et règles de conduite. Règlement d'examen.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p16-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     16
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p16-02",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     16
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 12 : accord de confidentialité de l'examen. Règlement d'examen.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p16-03",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     16,
+     17
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 13 : validité de 12 mois, renouvellement et nouvelle passation. Règle du programme, pas une pratique.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p17-01",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     17
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "En-tête courant répété à chaque page (nom du programme, « Exam guide »).",
+   "partage": null,
+   "motif": "en_tete_courant",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p17-02",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     17
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 14 : assistance, recours et données personnelles des candidats. Règlement d'examen.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  },
+  {
+   "id": "ccap-p17-03",
+   "source": {
+    "id": "ccap",
+    "pages": [
+     17
+    ],
+    "c": []
+   },
+   "nature": "hors_grille",
+   "pratique": null,
+   "offre": null,
+   "preuves": [],
+   "notation": null,
+   "axe": null,
+   "niveau": null,
+   "prealable": false,
+   "piste": null,
+   "applicabilite": {
+    "tags": [
+     "tous"
+    ],
+    "taille": ""
+   },
+   "statut": "extrait",
+   "verifie_le": "2026-12-02",
+   "raison": "Section 15 : historique des versions du guide (1.0 de juillet 2026, 1.1 de décembre 2026). Suivi du document ; la version 1.0 est dépassée et aucun de ses points n'est repris.",
+   "partage": null,
+   "motif": "logistique_examen",
+   "motif_lecteur": {
+    "lecteur": "Sonnet independent reader (separate session; did not write the points)",
+    "date": "2026-12-02",
+    "verdict": "OK",
+    "avis": "accord"
+   }
+  }
+ ],
+ "hors_client": {
+  "extrait": 16,
+  "repere": 15
+ }
+}

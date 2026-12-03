@@ -30,4 +30,6 @@ Dans les deux cas, c'est le même contenu : l'empreinte inscrite dans le fichier
 
 Dans l'application, retirez « bubble-audit » de la liste de vos extensions (ou, avec le zip, l'Owner la retire de la liste de l'organisation), et retirez la marketplace pour ne plus recevoir de mises à jour. Vos audits restent chez vous : supprimez-les vous-même si vous le souhaitez.
 
-Version 0.3.0. Licence propriétaire, Bubble Invest. Elle s'appuie aussi sur la grille de bonnes pratiques Bubble Invest (41 points sur la forme des skills).
+- **La matrice des risques** (`matrice-risques`) : un second document, à part de l'audit : pour chaque processus, la cote de risque avant et après l'IA et les validations humaines.
+
+Version 0.4.0. Licence propriétaire, Bubble Invest. Elle s'appuie aussi sur la grille de bonnes pratiques Bubble Invest (41 points sur la forme des skills).
