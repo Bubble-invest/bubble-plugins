@@ -1,4 +1,4 @@
 plugin: bubble-eclosion
-version: 0.3.0
-commit: b5dbb3a5d976321091eafb9fb0adf928026bb2fc
-tree-sha256: 58e8ca49a198fe009fb53af9ba0697e1f5df773e0464368f4580c75fcd364c79
+version: 0.3.1
+commit: 92ffcc51193fe4fbb8b91dd10bf7374f4395150e
+tree-sha256: f32ebdae54834ccfe168a0c32126d62b8483aa893d5577f9d3a5bd0c71cc239d

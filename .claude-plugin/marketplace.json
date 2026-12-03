@@ -11,7 +11,7 @@
       "name": "bubble-eclosion",
       "source": "./plugins/bubble-eclosion",
       "description": "Le canal d'échange avec Bubble, le parcours guidé de l'Éclosion, le Diagnostic Bubble : cartographier vos processus, cerner vos besoins, noter votre situation sur cinq axes, mesurer les risques avant et après l'IA, et fixer vos priorités. Et le relevé hebdomadaire de vos routines.",
-      "version": "0.3.0"
+      "version": "0.3.1"
     },
     {
       "name": "bubble-audit",

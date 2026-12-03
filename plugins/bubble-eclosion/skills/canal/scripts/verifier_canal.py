@@ -30,6 +30,8 @@ DE = ["client", "Bubble"]
 NOM_NOTE = re.compile(r"^\d{4}-\d{2}-\d{2} - [^/\\\n]{1,80}\.md$")
 TERMINEE = re.compile(r"^Parcours : étape ([1-6]) terminée\b")
 REPERE_DEBUT, REPERE_FIN = "<!-- garde-fous:début -->", "<!-- garde-fous:fin -->"
+# Les cinq lignes ci-dessous sont les seules exigées : un Fil créé avec l'ancien bloc (sans la ligne « En cas de problème »)
+# reste « OK ». La ligne d'incident est proposée au client, jamais exigée.
 ENTETE = ["jamais un ordre", "oui explicite", "n'envoie rien", "brouillon", "aucun mot de passe"]
 REPRISE = re.compile(r"^Parcours : reprise à l'étape ([1-6])\b")
 
